@@ -1,0 +1,1084 @@
+{
+ "id": "lesson-1",
+ "number": 1,
+ "cover": "img/scenes/cover1.webp",
+ "title": "My gadgets",
+ "ru": "Мои гаджеты",
+ "words": [
+  "camera",
+  "computer",
+  "headphones",
+  "keyboard",
+  "laptop",
+  "mobile-phone",
+  "mouse",
+  "printer",
+  "screen",
+  "speakers",
+  "tablet",
+  "tv"
+ ],
+ "warm": {
+  "title": "What gadgets have you got?",
+  "sub": "Расскажи, чем пользуешься каждый день",
+  "example": "I have got a laptop and a phone. And you?",
+  "pics": [
+   "tv",
+   "laptop",
+   "mobile-phone",
+   "tablet",
+   "camera",
+   "computer"
+  ],
+  "now": "спросите ученика, какие гаджеты есть у него дома.",
+  "hint": "Пусть ученик назовёт то, что есть у него дома. Ошибки пока не исправляйте. 3 минуты."
+ },
+ "video": {
+  "title": "Tom and the new computer",
+  "src": "video/tom-1-v2.mp4",
+  "audio": "audio/stories/tom-1.mp3",
+  "cover": "img/scenes/cover1.webp",
+  "lines": [
+   [
+    0.18,
+    1.81,
+    "Hello! This is Tom.",
+    "Привет! Это Том."
+   ],
+   [
+    2.49,
+    4.2,
+    "Tom has got a new computer.",
+    "У Тома новый компьютер."
+   ],
+   [
+    4.86,
+    6.53,
+    "Look! This is a screen.",
+    "Смотри! Это экран."
+   ],
+   [
+    7.19,
+    8.32,
+    "And this is a keyboard.",
+    "А это клавиатура."
+   ],
+   [
+    8.97,
+    11.21,
+    "Oh no! Tom is on the keyboard!",
+    "О нет! Том на клавиатуре!"
+   ],
+   [
+    11.94,
+    12.61,
+    "This is a mouse.",
+    "Это мышка."
+   ],
+   [
+    13.41,
+    15.3,
+    "A mouse? Tom likes mice!",
+    "Мышка? Том любит мышей!"
+   ],
+   [
+    16.07,
+    18.12,
+    "No, Tom! It's a computer mouse!",
+    "Нет, Том! Это компьютерная мышь!"
+   ],
+   [
+    18.91,
+    19.83,
+    "These are speakers.",
+    "Это колонки."
+   ],
+   [
+    20.54,
+    21.62,
+    "Too loud, Tom!",
+    "Слишком громко, Том!"
+   ],
+   [
+    22.25,
+    23.19,
+    "These are headphones.",
+    "Это наушники."
+   ],
+   [
+    23.96,
+    25.54,
+    "Shh! That's better.",
+    "Тсс! Так лучше."
+   ],
+   [
+    26.18,
+    28.13,
+    "What's this? It's a printer.",
+    "Что это? Это принтер."
+   ],
+   [
+    28.84,
+    31.66,
+    "One Tom, two Toms, three Toms!",
+    "Один Том, два Тома, три Тома!"
+   ],
+   [
+    32.46,
+    33.66,
+    "Where is the mobile phone?",
+    "Где телефон?"
+   ],
+   [
+    34.32,
+    36.74,
+    "Is it on the tablet? No, it isn't.",
+    "Он на планшете? Нет."
+   ],
+   [
+    37.35,
+    40.44,
+    "Is it under the TV? No, it isn't.",
+    "Он под телевизором? Нет."
+   ],
+   [
+    41.07,
+    42.82,
+    "Look! It's under Tom!",
+    "Смотри! Он под Томом!"
+   ],
+   [
+    43.52,
+    45.54,
+    "This is a camera. Smile, Tom!",
+    "Это камера. Улыбнись, Том!"
+   ],
+   [
+    46.15,
+    48.71,
+    "Good night, Tom! Tom is on the laptop.",
+    "Спокойной ночи, Том! Том на ноутбуке."
+   ],
+   [
+    49.41,
+    49.98,
+    "Bye-bye!",
+    "Пока-пока!"
+   ]
+  ],
+  "questions": [
+   "Where is Tom at the beginning?",
+   "How many Toms are there?",
+   "Where is the mobile phone?"
+  ],
+  "answers": "on the keyboard; three; under Tom"
+ },
+ "rule": {
+  "title": "Один предмет или несколько?",
+  "cols": [
+   {
+    "head": "This is",
+    "label": "Один предмет",
+    "pics": [
+     "mouse"
+    ],
+    "ex": "This is a mouse.",
+    "note": "Перед словом стоит a"
+   },
+   {
+    "head": "These are",
+    "label": "Два и больше",
+    "pics": [
+     "speakers",
+     "headphones"
+    ],
+    "ex": "These are speakers.",
+    "note": "Без a, на конце слова s"
+   }
+  ],
+  "extra": {
+   "title": "Где предмет?",
+   "rows": [
+    [
+     "on",
+     "на",
+     "The laptop is on the table."
+    ],
+    [
+     "in",
+     "в, внутри",
+     "The headphones are in the box."
+    ],
+    [
+     "under",
+     "под",
+     "The phone is under the table."
+    ]
+   ]
+  },
+  "now": "сравните два столбика и назовите предметы вокруг.",
+  "hint": "Headphones и speakers всегда во множественном числе: these are headphones. Попросите ученика описать пять предметов в комнате. 4 минуты."
+ },
+ "tasks": [
+  {
+   "id": "listen",
+   "type": "pick",
+   "name": "Послушай и выбери",
+   "title": "Послушай и выбери картинку",
+   "now": "послушай слово и нажми на картинку.",
+   "tip": "Послушай ещё раз. С какого звука начинается слово?",
+   "hint": "Если ученик ошибся, пусть послушает ещё раз и повторит слово вслух.",
+   "items": [
+    {
+     "audio": "laptop",
+     "opts": [
+      "@laptop",
+      "@tablet",
+      "@tv",
+      "@printer"
+     ],
+     "a": 0,
+     "say": "laptop",
+     "word": "laptop"
+    },
+    {
+     "audio": "mouse",
+     "opts": [
+      "@mouse",
+      "@keyboard",
+      "@camera",
+      "@speakers"
+     ],
+     "a": 0,
+     "say": "mouse",
+     "word": "mouse"
+    },
+    {
+     "audio": "printer",
+     "opts": [
+      "@printer",
+      "@keyboard",
+      "@speakers",
+      "@tablet"
+     ],
+     "a": 0,
+     "say": "printer",
+     "word": "printer"
+    },
+    {
+     "audio": "headphones",
+     "opts": [
+      "@headphones",
+      "@camera",
+      "@mouse",
+      "@mobile-phone"
+     ],
+     "a": 0,
+     "say": "headphones",
+     "word": "headphones"
+    },
+    {
+     "audio": "screen",
+     "opts": [
+      "@screen",
+      "@printer",
+      "@laptop",
+      "@speakers"
+     ],
+     "a": 0,
+     "say": "screen",
+     "word": "screen"
+    },
+    {
+     "audio": "camera",
+     "opts": [
+      "@camera",
+      "@mobile-phone",
+      "@printer",
+      "@mouse"
+     ],
+     "a": 0,
+     "say": "camera",
+     "word": "camera"
+    },
+    {
+     "audio": "speakers",
+     "opts": [
+      "@speakers",
+      "@headphones",
+      "@computer",
+      "@tv"
+     ],
+     "a": 0,
+     "say": "speakers",
+     "word": "speakers"
+    },
+    {
+     "audio": "keyboard",
+     "opts": [
+      "@keyboard",
+      "@mouse",
+      "@tablet",
+      "@screen"
+     ],
+     "a": 0,
+     "say": "keyboard",
+     "word": "keyboard"
+    }
+   ]
+  },
+  {
+   "id": "match",
+   "type": "match",
+   "name": "Слово и картинка",
+   "title": "Соедини слово и картинку",
+   "now": "нажми на слово, потом на его картинку.",
+   "tip": "Проговори слово вслух и посмотри на картинки ещё раз.",
+   "hint": "Попросите назвать картинку вслух до того, как ученик её нажмёт.",
+   "items": [
+    [
+     "camera",
+     "computer",
+     "keyboard",
+     "tablet"
+    ],
+    [
+     "mobile-phone",
+     "mouse",
+     "screen",
+     "headphones"
+    ],
+    [
+     "printer",
+     "speakers",
+     "laptop",
+     "tv"
+    ]
+   ]
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "name": "Собери слово из букв",
+   "title": "Собери слово из букв",
+   "now": "собери слово: нажимай на буквы по порядку.",
+   "tip": "Проговори слово медленно, по звукам.",
+   "hint": "Пусть ученик называет буквы по-английски, пока собирает слово.",
+   "items": [
+    {
+     "word": "mouse"
+    },
+    {
+     "word": "laptop"
+    },
+    {
+     "word": "tablet"
+    },
+    {
+     "word": "camera"
+    },
+    {
+     "word": "screen"
+    },
+    {
+     "word": "printer"
+    }
+   ]
+  },
+  {
+   "id": "odd",
+   "type": "pick",
+   "name": "Найди лишнее",
+   "title": "Найди лишнее",
+   "now": "прочитай вопрос и выбери один ответ.",
+   "tip": "Прочитай вопрос ещё раз: в нём есть подсказка.",
+   "hint": "Попросите объяснить выбор по-русски или по-английски: почему именно это слово?",
+   "items": [
+    {
+     "q": "Which one hasn’t got a screen?",
+     "opts": [
+      "mouse",
+      "tablet",
+      "laptop",
+      "TV"
+     ],
+     "a": 0,
+     "say": "A mouse hasn’t got a screen.",
+     "tip": "Hasn’t got значит «нет». У какого предмета нет экрана?"
+    },
+    {
+     "q": "Which one is not a gadget?",
+     "opts": [
+      "sandwich",
+      "tablet",
+      "camera",
+      "printer"
+     ],
+     "a": 0,
+     "say": "A sandwich is food!",
+     "tip": "Один из предметов можно съесть."
+    },
+    {
+     "q": "You can’t listen to music with it.",
+     "opts": [
+      "keyboard",
+      "headphones",
+      "speakers",
+      "laptop"
+     ],
+     "a": 0,
+     "say": "You type on a keyboard.",
+     "tip": "Из какого предмета не идёт звук?"
+    },
+    {
+     "q": "You can’t put it in your pocket.",
+     "opts": [
+      "TV",
+      "mobile phone",
+      "mouse",
+      "small camera"
+     ],
+     "a": 0,
+     "say": "A TV is too big for a pocket.",
+     "tip": "Pocket значит «карман». Что туда не влезет?"
+    },
+    {
+     "q": "Which one can’t take photos?",
+     "opts": [
+      "speakers",
+      "camera",
+      "mobile phone",
+      "tablet"
+     ],
+     "a": 0,
+     "say": "Speakers can’t take photos.",
+     "tip": "У какого предмета нет камеры?"
+    },
+    {
+     "q": "You can’t write words with it.",
+     "opts": [
+      "headphones",
+      "keyboard",
+      "laptop",
+      "mobile phone"
+     ],
+     "a": 0,
+     "say": "You put headphones on your ears.",
+     "tip": "Что надевают на уши?"
+    },
+    {
+     "q": "Which word is about one thing, not two?",
+     "opts": [
+      "camera",
+      "headphones",
+      "speakers",
+      "screens"
+     ],
+     "a": 0,
+     "say": "One camera, two cameras.",
+     "tip": "Посмотри на конец слов: где нет s?"
+    },
+    {
+     "q": "Which one works with paper?",
+     "opts": [
+      "printer",
+      "screen",
+      "mouse",
+      "TV"
+     ],
+     "a": 0,
+     "say": "A printer puts words and photos on paper.",
+     "tip": "Paper значит «бумага»."
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "type": "pick",
+   "name": "Послушай и угадай",
+   "title": "О каком предмете говорят?",
+   "now": "послушай фразу до конца и выбери картинку.",
+   "tip": "Послушай ещё раз и найди знакомое слово.",
+   "hint": "Включайте фразу два раза. Потом спросите, какое слово подсказало ответ.",
+   "items": [
+    {
+     "audio": "phrases/listen-1-1",
+     "opts": [
+      "@keyboard",
+      "@screen",
+      "@headphones",
+      "@camera"
+     ],
+     "a": 0,
+     "say": "You type words on it. It’s a keyboard.",
+     "word": "keyboard"
+    },
+    {
+     "audio": "phrases/listen-1-2",
+     "opts": [
+      "@headphones",
+      "@mouse",
+      "@tablet",
+      "@printer"
+     ],
+     "a": 0,
+     "say": "You put them on your ears. They are headphones.",
+     "word": "headphones"
+    },
+    {
+     "audio": "phrases/listen-1-3",
+     "opts": [
+      "@printer",
+      "@camera",
+      "@tv",
+      "@laptop"
+     ],
+     "a": 0,
+     "say": "It puts your photos on paper. It’s a printer.",
+     "word": "printer"
+    },
+    {
+     "audio": "phrases/listen-1-4",
+     "opts": [
+      "@tv",
+      "@mobile-phone",
+      "@speakers",
+      "@keyboard"
+     ],
+     "a": 0,
+     "say": "We watch films on it at home. It’s a TV.",
+     "word": "tv"
+    },
+    {
+     "audio": "phrases/listen-1-5",
+     "opts": [
+      "@camera",
+      "@mobile-phone",
+      "@screen",
+      "@tablet"
+     ],
+     "a": 0,
+     "say": "You take photos with it. It’s a camera.",
+     "word": "camera"
+    },
+    {
+     "audio": "phrases/listen-1-6",
+     "opts": [
+      "@mouse",
+      "@laptop",
+      "@headphones",
+      "@computer"
+     ],
+     "a": 0,
+     "say": "It has got an animal’s name. It’s a mouse.",
+     "word": "mouse"
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "type": "pick",
+   "name": "Правда или нет",
+   "title": "Правда или нет?",
+   "now": "прочитай предложение и реши, правда это или нет.",
+   "tip": "Посмотри на картинку и прочитай предложение ещё раз.",
+   "hint": "Если предложение неверное, попросите исправить его вслух.",
+   "items": [
+    {
+     "q": "This is a tablet.",
+     "img": "tablet",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, this is a tablet."
+    },
+    {
+     "q": "This is a printer.",
+     "img": "screen",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, this is a screen."
+    },
+    {
+     "q": "You type on it.",
+     "img": "keyboard",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "You type on a keyboard."
+    },
+    {
+     "q": "These are headphones.",
+     "img": "speakers",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, these are speakers."
+    },
+    {
+     "q": "It has got a big screen.",
+     "img": "tv",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "A TV has got a big screen."
+    },
+    {
+     "q": "You can wear it on your ears.",
+     "img": "camera",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, you take photos with a camera."
+    },
+    {
+     "q": "It has got an animal’s name.",
+     "img": "mouse",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "A mouse is an animal, too!"
+    },
+    {
+     "q": "This is a laptop.",
+     "img": "computer",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, this is a computer."
+    }
+   ]
+  },
+  {
+   "id": "grammar1",
+   "type": "pick",
+   "name": "This is / These are",
+   "title": "This is или These are?",
+   "now": "выбери слово, которое подходит в пропуск.",
+   "tip": "Предмет один или их несколько?",
+   "hint": "Попросите прочитать всё предложение вслух.",
+   "items": [
+    {
+     "gap": "___ headphones.",
+     "img": "headphones",
+     "opts": [
+      "This is",
+      "These are"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "These are headphones.",
+     "tip": "Посмотри на конец слова: там есть s."
+    },
+    {
+     "gap": "___ a laptop.",
+     "img": "laptop",
+     "opts": [
+      "This is",
+      "These are"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "This is a laptop.",
+     "tip": "Перед словом стоит a, значит предмет один."
+    },
+    {
+     "gap": "___ a mouse.",
+     "img": "mouse",
+     "opts": [
+      "This is",
+      "These are"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "This is a mouse.",
+     "tip": "Перед словом стоит a, значит предмет один."
+    },
+    {
+     "gap": "___ speakers.",
+     "img": "speakers",
+     "opts": [
+      "This is",
+      "These are"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "These are speakers.",
+     "tip": "Колонок две, и на конце слова есть s."
+    },
+    {
+     "gap": "___ three tablets.",
+     "img": "tablet*3",
+     "opts": [
+      "This is",
+      "These are"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "These are three tablets.",
+     "tip": "Планшетов три."
+    },
+    {
+     "gap": "___ my new camera.",
+     "img": "camera",
+     "opts": [
+      "This is",
+      "These are"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "This is my new camera.",
+     "tip": "Камера одна."
+    },
+    {
+     "gap": "___ my two phones.",
+     "img": "mobile-phone*2",
+     "opts": [
+      "This is",
+      "These are"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "These are my two phones.",
+     "tip": "Телефонов два."
+    },
+    {
+     "gap": "___ our TV.",
+     "img": "tv",
+     "opts": [
+      "This is",
+      "These are"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "This is our TV.",
+     "tip": "Телевизор один."
+    }
+   ],
+   "rule": true
+  },
+  {
+   "id": "grammar2",
+   "type": "pick",
+   "name": "Где предмет?",
+   "title": "On, in или under?",
+   "now": "выбери слово, которое подходит в пропуск.",
+   "tip": "On — на, in — внутри, under — под.",
+   "hint": "Потом положите ручку на стол, под стол и в пенал: пусть ученик скажет, где она.",
+   "items": [
+    {
+     "gap": "The laptop is ___ the table.",
+     "img": "scene:laptop-on",
+     "opts": [
+      "on",
+      "in",
+      "under"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "The laptop is on the table.",
+     "tip": "Ноутбук стоит на столе."
+    },
+    {
+     "gap": "The phone is ___ the table.",
+     "img": "scene:phone-under",
+     "opts": [
+      "on",
+      "in",
+      "under"
+     ],
+     "keep": true,
+     "a": 2,
+     "say": "The phone is under the table.",
+     "tip": "Телефон ниже стола."
+    },
+    {
+     "gap": "The headphones are ___ the box.",
+     "img": "scene:headphones-in",
+     "opts": [
+      "on",
+      "in",
+      "under"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "The headphones are in the box.",
+     "tip": "Наушники внутри коробки."
+    },
+    {
+     "gap": "The camera is ___ the box.",
+     "img": "scene:camera-on",
+     "opts": [
+      "on",
+      "in",
+      "under"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "The camera is on the box.",
+     "tip": "Коробка закрыта, камера стоит сверху."
+    },
+    {
+     "gap": "The speakers are ___ the table.",
+     "img": "scene:speakers-under",
+     "opts": [
+      "on",
+      "in",
+      "under"
+     ],
+     "keep": true,
+     "a": 2,
+     "say": "The speakers are under the table.",
+     "tip": "Колонки ниже стола."
+    },
+    {
+     "gap": "Tom is ___ the box.",
+     "img": "scene:tom-in",
+     "opts": [
+      "on",
+      "in",
+      "under"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "Tom is in the box.",
+     "tip": "Том сидит внутри коробки."
+    },
+    {
+     "gap": "Tom is ___ the table.",
+     "img": "scene:tom-on",
+     "opts": [
+      "on",
+      "in",
+      "under"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Tom is on the table.",
+     "tip": "Том сидит сверху."
+    },
+    {
+     "gap": "Now Tom is ___ the table.",
+     "img": "scene:tom-under",
+     "opts": [
+      "on",
+      "in",
+      "under"
+     ],
+     "keep": true,
+     "a": 2,
+     "say": "Now Tom is under the table.",
+     "tip": "Том спрятался внизу."
+    }
+   ],
+   "rule": true
+  },
+  {
+   "id": "order",
+   "type": "order",
+   "name": "Собери предложение",
+   "title": "Собери предложение",
+   "now": "нажимай на слова по порядку, чтобы получилось предложение.",
+   "tip": "Начни с того, о ком или о чём говорим.",
+   "hint": "После каждого предложения ученик читает его вслух целиком.",
+   "items": [
+    {
+     "ru": "Это моя новая камера.",
+     "img": "camera",
+     "say": "This is my new camera."
+    },
+    {
+     "ru": "Это большие колонки.",
+     "img": "speakers",
+     "say": "These are big speakers."
+    },
+    {
+     "ru": "Мышка на столе.",
+     "img": "mouse",
+     "say": "The mouse is on the table."
+    },
+    {
+     "ru": "У меня есть планшет.",
+     "img": "tablet",
+     "say": "I have got a tablet."
+    },
+    {
+     "ru": "Мой телефон под столом.",
+     "img": "scene:phone-under",
+     "say": "My phone is under the table."
+    },
+    {
+     "ru": "Где мои наушники?",
+     "img": "headphones",
+     "say": "Where are my headphones?"
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "type": "pick",
+   "name": "Прочитай и ответь",
+   "title": "Прочитай и ответь",
+   "now": "прочитай текст и ответь на вопрос.",
+   "tip": "Ответ точно есть в тексте.",
+   "hint": "Сначала ученик читает текст вслух, потом отвечает.",
+   "items": [
+    {
+     "q": "What is on Max’s desk?",
+     "opts": [
+      "a computer and speakers",
+      "a TV and a camera",
+      "a tablet and a printer"
+     ],
+     "a": 0,
+     "say": "His computer and two speakers are on the desk.",
+     "tip": "Найди предложение со словом desk."
+    },
+    {
+     "q": "Where are the headphones?",
+     "opts": [
+      "in the bag",
+      "under the desk",
+      "on the computer"
+     ],
+     "a": 0,
+     "say": "The headphones are in his bag.",
+     "tip": "Найди слово headphones и посмотри, что стоит рядом."
+    },
+    {
+     "q": "Whose camera is it?",
+     "opts": [
+      "his dad’s",
+      "his sister’s",
+      "Max’s"
+     ],
+     "a": 0,
+     "say": "The old camera is his dad’s.",
+     "tip": "Найди слово camera."
+    },
+    {
+     "q": "What does Max do on his computer?",
+     "opts": [
+      "He makes music.",
+      "He watches films.",
+      "He plays football."
+     ],
+     "a": 0,
+     "say": "Max makes music on his computer.",
+     "tip": "Читай второе предложение."
+    },
+    {
+     "q": "What is the problem?",
+     "opts": [
+      "The mouse isn’t there.",
+      "The screen is black.",
+      "The printer is old."
+     ],
+     "a": 0,
+     "say": "The mouse isn’t on the desk. The cat has got it!",
+     "tip": "Прочитай конец текста."
+    }
+   ],
+   "text": {
+    "title": "Max’s room",
+    "body": [
+     "Hi! I’m Max and this is my room. I make music on my computer. The computer is on my desk. These are my two speakers. They are on the desk, too.",
+     "My headphones are in my bag, because I take them to school. This is an old camera. It’s my dad’s, but I love it.",
+     "But where is my mouse? It isn’t on the desk. Oh no! My cat has got it. She is under the bed, and she thinks it’s a real mouse!"
+    ]
+   }
+  },
+  {
+   "id": "write",
+   "type": "type",
+   "name": "Напиши слово",
+   "title": "Напиши слово",
+   "now": "напиши слово по-английски и нажми «Проверить».",
+   "tip": "Проверь буквы. Можно послушать слово ещё раз.",
+   "hint": "Если слово трудное, пусть ученик сначала послушает его и назовёт по буквам.",
+   "items": [
+    {
+     "word": "tablet"
+    },
+    {
+     "word": "mouse"
+    },
+    {
+     "word": "screen"
+    },
+    {
+     "word": "printer"
+    },
+    {
+     "word": "laptop"
+    },
+    {
+     "word": "camera"
+    },
+    {
+     "word": "speakers"
+    },
+    {
+     "word": "keyboard"
+    }
+   ]
+  },
+  {
+   "id": "speak",
+   "type": "speak",
+   "name": "Расскажи сам",
+   "title": "Tell me about your gadgets",
+   "now": "говори вслух по карточкам и отмечай, что уже рассказал.",
+   "tip": "",
+   "hint": "Ученик говорит 4–6 предложений. Не перебивайте, ошибки разберите в конце. 5 минут.",
+   "items": [
+    {
+     "q": "What have you got?",
+     "start": "This is my …"
+    },
+    {
+     "q": "When do you use it?",
+     "start": "I use it every …"
+    },
+    {
+     "q": "Where is it now?",
+     "start": "It is on / in / under …"
+    },
+    {
+     "q": "What has your family got?",
+     "start": "My mum has got a …"
+    },
+    {
+     "q": "What haven’t you got?",
+     "start": "I haven’t got a …"
+    }
+   ],
+   "sub": "Расскажи о своих гаджетах. Начни с этих фраз."
+  }
+ ]
+}

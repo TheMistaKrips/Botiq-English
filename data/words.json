@@ -1,0 +1,303 @@
+{
+ "camera": {
+  "en": "camera",
+  "ru": "камера",
+  "img": "img/words/camera.svg",
+  "audio": "audio/words/camera.mp3",
+  "kind": "thing"
+ },
+ "computer": {
+  "en": "computer",
+  "ru": "компьютер",
+  "img": "img/words/computer.svg",
+  "audio": "audio/words/computer.mp3",
+  "kind": "thing"
+ },
+ "headphones": {
+  "en": "headphones",
+  "ru": "наушники",
+  "img": "img/words/headphones.svg",
+  "audio": "audio/words/headphones.mp3",
+  "kind": "thing"
+ },
+ "keyboard": {
+  "en": "keyboard",
+  "ru": "клавиатура",
+  "img": "img/words/keyboard.svg",
+  "audio": "audio/words/keyboard.mp3",
+  "kind": "thing"
+ },
+ "laptop": {
+  "en": "laptop",
+  "ru": "ноутбук",
+  "img": "img/words/laptop.svg",
+  "audio": "audio/words/laptop.mp3",
+  "kind": "thing"
+ },
+ "mobile-phone": {
+  "en": "mobile phone",
+  "ru": "мобильный телефон",
+  "img": "img/words/mobile-phone.svg",
+  "audio": "audio/words/mobile-phone.mp3",
+  "kind": "thing"
+ },
+ "mouse": {
+  "en": "mouse",
+  "ru": "мышка",
+  "img": "img/words/mouse.svg",
+  "audio": "audio/words/mouse.mp3",
+  "kind": "thing"
+ },
+ "printer": {
+  "en": "printer",
+  "ru": "принтер",
+  "img": "img/words/printer.svg",
+  "audio": "audio/words/printer.mp3",
+  "kind": "thing"
+ },
+ "screen": {
+  "en": "screen",
+  "ru": "экран",
+  "img": "img/words/screen.svg",
+  "audio": "audio/words/screen.mp3",
+  "kind": "thing"
+ },
+ "speakers": {
+  "en": "speakers",
+  "ru": "колонки",
+  "img": "img/words/speakers.svg",
+  "audio": "audio/words/speakers.mp3",
+  "kind": "thing"
+ },
+ "tablet": {
+  "en": "tablet",
+  "ru": "планшет",
+  "img": "img/words/tablet.svg",
+  "audio": "audio/words/tablet.mp3",
+  "kind": "thing"
+ },
+ "tv": {
+  "en": "TV",
+  "ru": "телевизор",
+  "img": "img/words/tv.svg",
+  "audio": "audio/words/tv.mp3",
+  "kind": "thing"
+ },
+ "chat-online": {
+  "en": "chat online",
+  "ru": "общаться онлайн",
+  "img": "img/words/chat-online.svg",
+  "audio": "audio/words/chat-online.mp3",
+  "kind": "thing"
+ },
+ "download-a-song": {
+  "en": "download a song",
+  "ru": "скачивать песню",
+  "img": "img/words/download-a-song.svg",
+  "audio": "audio/words/download-a-song.mp3",
+  "kind": "thing"
+ },
+ "send-an-email": {
+  "en": "send an email",
+  "ru": "отправлять письмо",
+  "img": "img/words/send-an-email.svg",
+  "audio": "audio/words/send-an-email.mp3",
+  "kind": "thing"
+ },
+ "surf-the-internet": {
+  "en": "surf the Internet",
+  "ru": "сидеть в интернете",
+  "img": "img/words/surf-the-internet.svg",
+  "audio": "audio/words/surf-the-internet.mp3",
+  "kind": "thing"
+ },
+ "take-a-selfie": {
+  "en": "take a selfie",
+  "ru": "делать селфи",
+  "img": "img/words/take-a-selfie.svg",
+  "audio": "audio/words/take-a-selfie.mp3",
+  "kind": "thing"
+ },
+ "take-a-photo": {
+  "en": "take a photo",
+  "ru": "делать фото",
+  "img": "img/words/take-a-photo.svg",
+  "audio": "audio/words/take-a-photo.mp3",
+  "kind": "thing"
+ },
+ "talk-on-the-phone": {
+  "en": "talk on the phone",
+  "ru": "говорить по телефону",
+  "img": "img/words/talk-on-the-phone.svg",
+  "audio": "audio/words/talk-on-the-phone.mp3",
+  "kind": "thing"
+ },
+ "text-a-friend": {
+  "en": "text a friend",
+  "ru": "писать другу",
+  "img": "img/words/text-a-friend.svg",
+  "audio": "audio/words/text-a-friend.mp3",
+  "kind": "thing"
+ },
+ "beach": {
+  "en": "beach",
+  "ru": "пляж",
+  "img": "img/words/beach.svg",
+  "audio": "audio/words/beach.mp3",
+  "kind": "view"
+ },
+ "city": {
+  "en": "city",
+  "ru": "большой город",
+  "img": "img/words/city.svg",
+  "audio": "audio/words/city.mp3",
+  "kind": "view"
+ },
+ "desert": {
+  "en": "desert",
+  "ru": "пустыня",
+  "img": "img/words/desert.svg",
+  "audio": "audio/words/desert.mp3",
+  "kind": "view"
+ },
+ "forest": {
+  "en": "forest",
+  "ru": "лес",
+  "img": "img/words/forest.svg",
+  "audio": "audio/words/forest.mp3",
+  "kind": "view"
+ },
+ "island": {
+  "en": "island",
+  "ru": "остров",
+  "img": "img/words/island.svg",
+  "audio": "audio/words/island.mp3",
+  "kind": "view"
+ },
+ "lake": {
+  "en": "lake",
+  "ru": "озеро",
+  "img": "img/words/lake.svg",
+  "audio": "audio/words/lake.mp3",
+  "kind": "view"
+ },
+ "mountain": {
+  "en": "mountain",
+  "ru": "гора",
+  "img": "img/words/mountain.svg",
+  "audio": "audio/words/mountain.mp3",
+  "kind": "view"
+ },
+ "river": {
+  "en": "river",
+  "ru": "река",
+  "img": "img/words/river.svg",
+  "audio": "audio/words/river.mp3",
+  "kind": "view"
+ },
+ "sea": {
+  "en": "sea",
+  "ru": "море",
+  "img": "img/words/sea.svg",
+  "audio": "audio/words/sea.mp3",
+  "kind": "view"
+ },
+ "town": {
+  "en": "town",
+  "ru": "небольшой город",
+  "img": "img/words/town.svg",
+  "audio": "audio/words/town.mp3",
+  "kind": "view"
+ },
+ "volcano": {
+  "en": "volcano",
+  "ru": "вулкан",
+  "img": "img/words/volcano.svg",
+  "audio": "audio/words/volcano.mp3",
+  "kind": "view"
+ },
+ "waterfall": {
+  "en": "waterfall",
+  "ru": "водопад",
+  "img": "img/words/waterfall.svg",
+  "audio": "audio/words/waterfall.mp3",
+  "kind": "view"
+ },
+ "winter": {
+  "en": "winter",
+  "ru": "зима",
+  "img": "img/words/winter.webp",
+  "kind": "view",
+  "audio": "audio/words/winter.mp3"
+ },
+ "spring": {
+  "en": "spring",
+  "ru": "весна",
+  "img": "img/words/spring.webp",
+  "kind": "view",
+  "audio": "audio/words/spring.mp3"
+ },
+ "summer": {
+  "en": "summer",
+  "ru": "лето",
+  "img": "img/words/summer.webp",
+  "kind": "view",
+  "audio": "audio/words/summer.mp3"
+ },
+ "autumn": {
+  "en": "autumn",
+  "ru": "осень",
+  "img": "img/words/autumn.webp",
+  "kind": "view",
+  "audio": "audio/words/autumn.mp3"
+ },
+ "go-skiing": {
+  "en": "go skiing",
+  "ru": "кататься на лыжах",
+  "img": "img/words/go-skiing.webp",
+  "kind": "view",
+  "audio": "audio/words/go-skiing.mp3"
+ },
+ "go-skating": {
+  "en": "go skating",
+  "ru": "кататься на коньках",
+  "img": "img/words/go-skating.webp",
+  "kind": "view",
+  "audio": "audio/words/go-skating.mp3"
+ },
+ "go-hiking": {
+  "en": "go hiking",
+  "ru": "ходить в поход",
+  "img": "img/words/go-hiking.webp",
+  "kind": "view",
+  "audio": "audio/words/go-hiking.mp3"
+ },
+ "go-fishing": {
+  "en": "go fishing",
+  "ru": "рыбачить",
+  "img": "img/words/go-fishing.webp",
+  "kind": "view",
+  "audio": "audio/words/go-fishing.mp3"
+ },
+ "go-swimming": {
+  "en": "go swimming",
+  "ru": "плавать",
+  "img": "img/words/go-swimming.webp",
+  "kind": "view",
+  "audio": "audio/words/go-swimming.mp3"
+ },
+ "ride-a-bike": {
+  "en": "ride a bike",
+  "ru": "кататься на велосипеде",
+  "img": "img/words/ride-a-bike.webp",
+  "kind": "view",
+  "audio": "audio/words/ride-a-bike.mp3"
+ },
+ "go-camping": {
+  "en": "go camping",
+  "ru": "отдыхать с палаткой",
+  "img": "img/words/go-camping.webp",
+  "kind": "view",
+  "audio": "audio/words/go-camping.mp3"
+ }
+}

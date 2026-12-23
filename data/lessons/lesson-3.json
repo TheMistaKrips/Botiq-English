@@ -1,0 +1,1093 @@
+{
+ "id": "lesson-3",
+ "number": 3,
+ "cover": "img/scenes/cover3.webp",
+ "title": "Places on the map",
+ "ru": "Места на карте",
+ "words": [
+  "beach",
+  "city",
+  "desert",
+  "forest",
+  "island",
+  "lake",
+  "mountain",
+  "river",
+  "sea",
+  "town",
+  "volcano",
+  "waterfall"
+ ],
+ "warm": {
+  "title": "Where do you want to go?",
+  "sub": "Представь, что можно поехать куда угодно",
+  "example": "I want to go to the sea. And you?",
+  "pics": [
+   "sea",
+   "mountain",
+   "city",
+   "forest",
+   "island",
+   "desert"
+  ],
+  "now": "спросите ученика, куда он хочет поехать.",
+  "hint": "Пусть ученик выберет картинку и скажет: I want to go to the … Ошибки пока не исправляйте. 3 минуты."
+ },
+ "video": {
+  "title": "Tom’s big trip",
+  "src": "video/tom-3-v2.mp4",
+  "audio": "audio/stories/tom-3.mp3",
+  "cover": "img/scenes/cover3.webp",
+  "lines": [
+   [
+    0.08,
+    2.61,
+    "Tom has got a map and a little red plane.",
+    "У Тома есть карта и маленький красный самолёт."
+   ],
+   [
+    3.26,
+    3.9,
+    "Let's go!",
+    "Поехали!"
+   ],
+   [
+    4.51,
+    7.0,
+    "Look, Tom! There is a big city.",
+    "Смотри, Том! Большой город."
+   ],
+   [
+    7.65,
+    8.95,
+    "And there is a small town.",
+    "А вот маленький городок."
+   ],
+   [
+    9.67,
+    12.24,
+    "There is a forest. There are a lot of trees.",
+    "Вот лес. Тут много деревьев."
+   ],
+   [
+    12.93,
+    14.32,
+    "There is a long river.",
+    "Вот длинная река."
+   ],
+   [
+    14.94,
+    16.36,
+    "And there is a blue lake.",
+    "А вот синее озеро."
+   ],
+   [
+    17.1,
+    19.2,
+    "There are fish in the lake! Yummy!",
+    "В озере рыба! Вкуснятина!"
+   ],
+   [
+    19.83,
+    23.06,
+    "There is a high mountain. Brrr! It's cold!",
+    "Вот высокая гора. Бр-р! Холодно!"
+   ],
+   [
+    23.65,
+    26.58,
+    "There is a desert. Phew! It's hot!",
+    "Вот пустыня. Уф! Жарко!"
+   ],
+   [
+    27.19,
+    29.48,
+    "There is a waterfall. Splash!",
+    "Вот водопад. Плюх!"
+   ],
+   [
+    30.05,
+    32.15,
+    "Oh, Tom! You are wet!",
+    "Ой, Том! Ты мокрый!"
+   ],
+   [
+    32.83,
+    34.86,
+    "Wow! There is the sea!",
+    "Ух ты! Море!"
+   ],
+   [
+    35.5,
+    37.11,
+    "There is an island in the sea.",
+    "В море есть остров."
+   ],
+   [
+    37.83,
+    39.2,
+    "There is a beach on the island.",
+    "На острове есть пляж."
+   ],
+   [
+    39.8,
+    41.59,
+    "Is there a mountain on the island?",
+    "На острове есть гора?"
+   ],
+   [
+    42.15,
+    44.25,
+    "No, Tom! It isn't a mountain.",
+    "Нет, Том! Это не гора."
+   ],
+   [
+    44.88,
+    46.69,
+    "It's a volcano! Boom!",
+    "Это вулкан! Бум!"
+   ],
+   [
+    47.33,
+    48.93,
+    "Run, Tom, run!",
+    "Беги, Том, беги!"
+   ],
+   [
+    49.6,
+    50.79,
+    "Home, sweet home.",
+    "Дом, милый дом."
+   ],
+   [
+    51.3,
+    52.1,
+    "Bye-bye!",
+    "Пока-пока!"
+   ]
+  ],
+  "questions": [
+   "What colour is Tom’s plane?",
+   "Where are the fish?",
+   "Is it a mountain on the island?"
+  ],
+  "answers": "red; in the lake; no, it’s a volcano"
+ },
+ "rule": {
+  "title": "Одно место или несколько?",
+  "cols": [
+   {
+    "head": "There is",
+    "label": "Одно",
+    "pics": [
+     "lake"
+    ],
+    "ex": "There is a lake.",
+    "note": "Дальше a или an"
+   },
+   {
+    "head": "There are",
+    "label": "Два и больше",
+    "pics": [
+     "forest"
+    ],
+    "ex": "There are a lot of trees.",
+    "note": "На конце слова s"
+   }
+  ],
+  "extra": {
+   "title": "Вопрос и ответ",
+   "rows": [
+    [
+     "?",
+     "спрашиваем",
+     "Is there a beach on the island?"
+    ],
+    [
+     "+",
+     "да",
+     "Yes, there is."
+    ],
+    [
+     "−",
+     "нет",
+     "No, there isn’t."
+    ]
+   ]
+  },
+  "now": "сравните два столбика и расскажите, что есть в вашем городе.",
+  "hint": "В вопросе is и there меняются местами: Is there a beach? Попросите сказать пять предложений о своём городе. 4 минуты."
+ },
+ "tasks": [
+  {
+   "id": "listen",
+   "type": "pick",
+   "name": "Послушай и выбери",
+   "title": "Послушай и выбери картинку",
+   "now": "послушай слово и нажми на картинку.",
+   "tip": "Послушай ещё раз и повтори слово вслух.",
+   "hint": "Обратите внимание на island: буква s не читается.",
+   "items": [
+    {
+     "audio": "beach",
+     "opts": [
+      "@beach",
+      "@sea",
+      "@desert",
+      "@island"
+     ],
+     "a": 0,
+     "say": "beach",
+     "word": "beach"
+    },
+    {
+     "audio": "mountain",
+     "opts": [
+      "@mountain",
+      "@volcano",
+      "@waterfall",
+      "@forest"
+     ],
+     "a": 0,
+     "say": "mountain",
+     "word": "mountain"
+    },
+    {
+     "audio": "river",
+     "opts": [
+      "@river",
+      "@lake",
+      "@sea",
+      "@waterfall"
+     ],
+     "a": 0,
+     "say": "river",
+     "word": "river"
+    },
+    {
+     "audio": "town",
+     "opts": [
+      "@town",
+      "@city",
+      "@beach",
+      "@lake"
+     ],
+     "a": 0,
+     "say": "town",
+     "word": "town"
+    },
+    {
+     "audio": "volcano",
+     "opts": [
+      "@volcano",
+      "@mountain",
+      "@island",
+      "@desert"
+     ],
+     "a": 0,
+     "say": "volcano",
+     "word": "volcano"
+    },
+    {
+     "audio": "forest",
+     "opts": [
+      "@forest",
+      "@mountain",
+      "@town",
+      "@river"
+     ],
+     "a": 0,
+     "say": "forest",
+     "word": "forest"
+    },
+    {
+     "audio": "island",
+     "opts": [
+      "@island",
+      "@sea",
+      "@lake",
+      "@beach"
+     ],
+     "a": 0,
+     "say": "island",
+     "word": "island"
+    },
+    {
+     "audio": "waterfall",
+     "opts": [
+      "@waterfall",
+      "@river",
+      "@volcano",
+      "@city"
+     ],
+     "a": 0,
+     "say": "waterfall",
+     "word": "waterfall"
+    }
+   ]
+  },
+  {
+   "id": "match",
+   "type": "match",
+   "name": "Слово и картинка",
+   "title": "Соедини слово и картинку",
+   "now": "нажми на слово, потом на его картинку.",
+   "tip": "City больше, чем town. Lake со всех сторон окружают берега.",
+   "hint": "Попросите назвать картинку вслух до того, как ученик её нажмёт.",
+   "items": [
+    [
+     "beach",
+     "city",
+     "desert",
+     "lake"
+    ],
+    [
+     "forest",
+     "island",
+     "river",
+     "volcano"
+    ],
+    [
+     "mountain",
+     "sea",
+     "town",
+     "waterfall"
+    ]
+   ]
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "name": "Собери слово из букв",
+   "title": "Собери слово из букв",
+   "now": "собери слово: нажимай на буквы по порядку.",
+   "tip": "Проговори слово медленно. В слове island есть буква, которую не слышно.",
+   "hint": "Пусть ученик называет буквы по-английски, пока собирает слово.",
+   "items": [
+    {
+     "word": "beach"
+    },
+    {
+     "word": "river"
+    },
+    {
+     "word": "forest"
+    },
+    {
+     "word": "desert"
+    },
+    {
+     "word": "island"
+    },
+    {
+     "word": "mountain"
+    }
+   ]
+  },
+  {
+   "id": "odd",
+   "type": "pick",
+   "name": "Найди лишнее",
+   "title": "Найди лишнее",
+   "now": "прочитай вопрос и выбери один ответ.",
+   "tip": "Прочитай вопрос ещё раз: в нём есть подсказка.",
+   "hint": "Попросите объяснить выбор: почему остальные варианты не подходят?",
+   "items": [
+    {
+     "q": "Which one isn’t water?",
+     "opts": [
+      "mountain",
+      "river",
+      "lake",
+      "sea"
+     ],
+     "a": 0,
+     "say": "A mountain isn’t water.",
+     "tip": "Три слова про воду."
+    },
+    {
+     "q": "Which place is always hot and dry?",
+     "opts": [
+      "desert",
+      "forest",
+      "lake",
+      "waterfall"
+     ],
+     "a": 0,
+     "say": "It is hot and dry in the desert.",
+     "tip": "Dry значит «сухой»."
+    },
+    {
+     "q": "Where don’t people live?",
+     "opts": [
+      "volcano",
+      "city",
+      "town",
+      "house"
+     ],
+     "a": 0,
+     "say": "It’s hot inside a volcano!",
+     "tip": "Где жить слишком горячо?"
+    },
+    {
+     "q": "Which place isn’t high?",
+     "opts": [
+      "beach",
+      "mountain",
+      "volcano",
+      "tall house"
+     ],
+     "a": 0,
+     "say": "A beach is next to the sea. It isn’t high.",
+     "tip": "High значит «высокий»."
+    },
+    {
+     "q": "Which one isn’t a place?",
+     "opts": [
+      "headphones",
+      "city",
+      "island",
+      "forest"
+     ],
+     "a": 0,
+     "say": "Headphones are a gadget.",
+     "tip": "Вспомни первый урок."
+    },
+    {
+     "q": "Where can’t you see sand?",
+     "opts": [
+      "forest",
+      "beach",
+      "desert",
+      "sea island"
+     ],
+     "a": 0,
+     "say": "There are trees in the forest.",
+     "tip": "Sand значит «песок»."
+    },
+    {
+     "q": "Which place is very big, with a lot of people?",
+     "opts": [
+      "city",
+      "town",
+      "beach",
+      "lake"
+     ],
+     "a": 0,
+     "say": "A city is bigger than a town.",
+     "tip": "City или town: что больше?"
+    },
+    {
+     "q": "Where can’t a boat go?",
+     "opts": [
+      "desert",
+      "sea",
+      "lake",
+      "river"
+     ],
+     "a": 0,
+     "say": "There isn’t any water in the desert.",
+     "tip": "Лодке нужна вода."
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "type": "pick",
+   "name": "Угадай место",
+   "title": "Что это за место?",
+   "now": "послушай фразу до конца и выбери картинку.",
+   "tip": "Послушай ещё раз и найди знакомое слово.",
+   "hint": "Включайте фразу два раза. Потом спросите, какое слово подсказало ответ.",
+   "items": [
+    {
+     "audio": "phrases/listen-3-1",
+     "opts": [
+      "@desert",
+      "@beach",
+      "@volcano",
+      "@city"
+     ],
+     "a": 0,
+     "say": "It’s very hot. There is a lot of sand. It’s a desert.",
+     "word": "desert"
+    },
+    {
+     "audio": "phrases/listen-3-2",
+     "opts": [
+      "@forest",
+      "@town",
+      "@river",
+      "@mountain"
+     ],
+     "a": 0,
+     "say": "There are a lot of trees. It’s a forest.",
+     "word": "forest"
+    },
+    {
+     "audio": "phrases/listen-3-3",
+     "opts": [
+      "@island",
+      "@lake",
+      "@desert",
+      "@waterfall"
+     ],
+     "a": 0,
+     "say": "There is water all around it. It’s an island.",
+     "word": "island"
+    },
+    {
+     "audio": "phrases/listen-3-4",
+     "opts": [
+      "@volcano",
+      "@mountain",
+      "@beach",
+      "@city"
+     ],
+     "a": 0,
+     "say": "It is very hot inside. It’s a volcano.",
+     "word": "volcano"
+    },
+    {
+     "audio": "phrases/listen-3-5",
+     "opts": [
+      "@city",
+      "@forest",
+      "@island",
+      "@lake"
+     ],
+     "a": 0,
+     "say": "There are a lot of people and cars. It’s a city.",
+     "word": "city"
+    },
+    {
+     "audio": "phrases/listen-3-6",
+     "opts": [
+      "@waterfall",
+      "@river",
+      "@sea",
+      "@mountain"
+     ],
+     "a": 0,
+     "say": "The river falls down here. It’s a waterfall.",
+     "word": "waterfall"
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "type": "pick",
+   "name": "Правда или нет",
+   "title": "Правда или нет?",
+   "now": "прочитай предложение и реши, правда это или нет.",
+   "tip": "Картинка подскажет, что это за место.",
+   "hint": "Если предложение неверное, попросите исправить его вслух.",
+   "items": [
+    {
+     "q": "The Volga is a river.",
+     "img": "river",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, the Volga is a long river."
+    },
+    {
+     "q": "Baikal is a sea.",
+     "img": "lake",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, Baikal is a lake."
+    },
+    {
+     "q": "The Sahara is a desert.",
+     "img": "desert",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, it’s a very big desert."
+    },
+    {
+     "q": "Moscow is a small town.",
+     "img": "city",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, Moscow is a very big city."
+    },
+    {
+     "q": "There is water all around an island.",
+     "img": "island",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, there is."
+    },
+    {
+     "q": "There are a lot of trees in the desert.",
+     "img": "desert",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, there are a lot of trees in the forest."
+    },
+    {
+     "q": "Etna is a volcano.",
+     "img": "volcano",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, Etna is a volcano in Italy."
+    },
+    {
+     "q": "Elbrus is a beach.",
+     "img": "mountain",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, Elbrus is a very high mountain."
+    }
+   ]
+  },
+  {
+   "id": "grammar1",
+   "type": "pick",
+   "name": "There is / There are",
+   "title": "There is или There are?",
+   "now": "посмотри на картинку и выбери начало предложения.",
+   "tip": "Посмотри: предмет один или их много?",
+   "hint": "Попросите прочитать всё предложение вслух.",
+   "items": [
+    {
+     "gap": "___ a boat in the sea.",
+     "img": "sea",
+     "opts": [
+      "There is",
+      "There are"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "There is a boat in the sea.",
+     "tip": "Лодка одна, перед словом стоит a."
+    },
+    {
+     "gap": "___ a lot of trees in the forest.",
+     "img": "forest",
+     "opts": [
+      "There is",
+      "There are"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "There are a lot of trees in the forest.",
+     "tip": "Деревьев много."
+    },
+    {
+     "gap": "___ three houses in the town.",
+     "img": "town",
+     "opts": [
+      "There is",
+      "There are"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "There are three houses in the town.",
+     "tip": "Домов три."
+    },
+    {
+     "gap": "___ a cactus in the desert.",
+     "img": "desert",
+     "opts": [
+      "There is",
+      "There are"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "There is a cactus in the desert.",
+     "tip": "Кактус один."
+    },
+    {
+     "gap": "___ two palm trees on the island.",
+     "img": "island",
+     "opts": [
+      "There is",
+      "There are"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "There are two palm trees on the island.",
+     "tip": "Пальм две."
+    },
+    {
+     "gap": "___ snow on the mountain.",
+     "img": "mountain",
+     "opts": [
+      "There is",
+      "There are"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "There is snow on the mountain.",
+     "tip": "Снег нельзя посчитать: один снег, два снега. Такие слова идут с there is."
+    },
+    {
+     "gap": "___ a lot of tall houses in the city.",
+     "img": "city",
+     "opts": [
+      "There is",
+      "There are"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "There are a lot of tall houses in the city.",
+     "tip": "Домов много."
+    },
+    {
+     "gap": "___ an umbrella on the beach.",
+     "img": "beach",
+     "opts": [
+      "There is",
+      "There are"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "There is an umbrella on the beach.",
+     "tip": "Зонт один, перед словом стоит an."
+    }
+   ],
+   "rule": true
+  },
+  {
+   "id": "grammar2",
+   "type": "pick",
+   "name": "Что на карте?",
+   "title": "Что есть на острове?",
+   "now": "посмотри на карту и ответь на вопрос.",
+   "tip": "Посмотри на карту внимательнее.",
+   "hint": "Потом поменяйтесь ролями: пусть ученик спрашивает вас.",
+   "items": [
+    {
+     "q": "Is there a mountain on the island?",
+     "img": "scene:map",
+     "opts": [
+      "Yes, there is.",
+      "No, there isn’t."
+     ],
+     "a": 0,
+     "say": "Yes, there is a mountain.",
+     "tip": "Посмотри на верх карты.",
+     "keep": false
+    },
+    {
+     "q": "Is there a volcano on the island?",
+     "img": "scene:map",
+     "opts": [
+      "No, there isn’t.",
+      "Yes, there is."
+     ],
+     "a": 0,
+     "say": "No, there isn’t a volcano.",
+     "tip": "Гора есть, а дыма над ней нет.",
+     "keep": false
+    },
+    {
+     "q": "How many lakes are there?",
+     "img": "scene:map",
+     "opts": [
+      "There are two.",
+      "There is one.",
+      "There are three."
+     ],
+     "a": 0,
+     "say": "There are two lakes.",
+     "tip": "Посчитай голубые овалы.",
+     "keep": false
+    },
+    {
+     "q": "Are there any houses?",
+     "img": "scene:map",
+     "opts": [
+      "Yes, there are.",
+      "No, there aren’t."
+     ],
+     "a": 0,
+     "say": "Yes, there are three houses.",
+     "tip": "Посмотри справа.",
+     "keep": false
+    },
+    {
+     "q": "How many rivers are there?",
+     "img": "scene:map",
+     "opts": [
+      "There is one.",
+      "There are two.",
+      "There are three."
+     ],
+     "a": 0,
+     "say": "There is one river.",
+     "tip": "Река течёт от горы к морю.",
+     "keep": false
+    },
+    {
+     "q": "Is there a desert on the island?",
+     "img": "scene:map",
+     "opts": [
+      "No, there isn’t.",
+      "Yes, there is."
+     ],
+     "a": 0,
+     "say": "No, there isn’t a desert.",
+     "tip": "Остров почти весь зелёный.",
+     "keep": false
+    },
+    {
+     "q": "How many trees are there?",
+     "img": "scene:map",
+     "opts": [
+      "There are four.",
+      "There are two.",
+      "There is one."
+     ],
+     "a": 0,
+     "say": "There are four trees.",
+     "tip": "Посчитай ёлки слева.",
+     "keep": false
+    },
+    {
+     "q": "Are there any cars?",
+     "img": "scene:map",
+     "opts": [
+      "No, there aren’t.",
+      "Yes, there are."
+     ],
+     "a": 0,
+     "say": "No, there aren’t any cars.",
+     "tip": "На карте только природа и дома.",
+     "keep": false
+    }
+   ],
+   "rule": true
+  },
+  {
+   "id": "order",
+   "type": "order",
+   "name": "Собери предложение",
+   "title": "Собери предложение",
+   "now": "нажимай на слова по порядку, чтобы получилось предложение.",
+   "tip": "Начни с There is, There are или Is there.",
+   "hint": "После каждого предложения ученик читает его вслух целиком.",
+   "items": [
+    {
+     "ru": "В лесу есть озеро.",
+     "img": "lake",
+     "say": "There is a lake in the forest.",
+     "alt": [
+      "In the forest there is a lake"
+     ]
+    },
+    {
+     "ru": "На острове есть две горы.",
+     "img": "island",
+     "say": "There are two mountains on the island.",
+     "alt": [
+      "On the island there are two mountains"
+     ]
+    },
+    {
+     "ru": "В моём городе есть река.",
+     "img": "river",
+     "say": "There is a river in my town.",
+     "alt": [
+      "In my town there is a river"
+     ]
+    },
+    {
+     "ru": "Есть ли пляж рядом с морем?",
+     "img": "beach",
+     "say": "Is there a beach near the sea?"
+    },
+    {
+     "ru": "В этом городе много людей.",
+     "img": "city",
+     "say": "There are a lot of people in this city.",
+     "alt": [
+      "In this city there are a lot of people"
+     ]
+    },
+    {
+     "ru": "В пустыне нет реки.",
+     "img": "desert",
+     "say": "There isn’t a river in the desert.",
+     "alt": [
+      "In the desert there isn’t a river"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "type": "pick",
+   "name": "Прочитай и ответь",
+   "title": "Прочитай письмо",
+   "now": "прочитай текст и ответь на вопрос.",
+   "tip": "Ответ точно есть в письме.",
+   "hint": "Сначала ученик читает письмо вслух, потом отвечает.",
+   "items": [
+    {
+     "q": "Where is Nika?",
+     "opts": [
+      "on an island",
+      "in a desert",
+      "in a big city"
+     ],
+     "a": 0,
+     "say": "Nika is on a small island.",
+     "tip": "Прочитай первое предложение."
+    },
+    {
+     "q": "How many houses are there in the village?",
+     "opts": [
+      "about twenty",
+      "two",
+      "a hundred"
+     ],
+     "a": 0,
+     "say": "There are about twenty houses.",
+     "tip": "Найди слово houses."
+    },
+    {
+     "q": "What is behind the forest?",
+     "opts": [
+      "a volcano",
+      "a lake",
+      "a beach"
+     ],
+     "a": 0,
+     "say": "There is a volcano behind the forest.",
+     "tip": "Найди слово behind: «позади»."
+    },
+    {
+     "q": "Is the volcano dangerous now?",
+     "opts": [
+      "No, it’s asleep.",
+      "Yes, it’s very hot.",
+      "There isn’t a volcano."
+     ],
+     "a": 0,
+     "say": "The volcano is asleep.",
+     "tip": "Asleep значит «спит»."
+    },
+    {
+     "q": "What does Nika do every morning?",
+     "opts": [
+      "She swims in the sea.",
+      "She goes to the city.",
+      "She sends emails."
+     ],
+     "a": 0,
+     "say": "She swims in the sea every morning.",
+     "tip": "Найди слово morning."
+    }
+   ],
+   "text": {
+    "title": "A letter from Nika",
+    "body": [
+     "Hi, Dan! I’m on a small island with my family. There is one village here, and there are about twenty houses in it. There aren’t any cars!",
+     "Our house is near the beach. I swim in the sea every morning. There is a big forest on the island, too. And guess what? There is a volcano behind the forest!",
+     "Don’t worry, it’s asleep. My dad says there is a waterfall near it. We want to find it tomorrow. See you soon! Nika"
+    ]
+   }
+  },
+  {
+   "id": "write",
+   "type": "type",
+   "name": "Напиши слово",
+   "title": "Напиши слово",
+   "now": "напиши слово по-английски и нажми «Проверить».",
+   "tip": "Проверь буквы. Можно послушать слово ещё раз.",
+   "hint": "Если слово трудное, пусть ученик сначала послушает его и назовёт по буквам.",
+   "items": [
+    {
+     "word": "sea"
+    },
+    {
+     "word": "lake"
+    },
+    {
+     "word": "city"
+    },
+    {
+     "word": "river"
+    },
+    {
+     "word": "beach"
+    },
+    {
+     "word": "forest"
+    },
+    {
+     "word": "desert"
+    },
+    {
+     "word": "island"
+    }
+   ]
+  },
+  {
+   "id": "speak",
+   "type": "speak",
+   "name": "Расскажи сам",
+   "title": "Tell me about your place",
+   "now": "говори вслух по карточкам и отмечай, что уже рассказал.",
+   "tip": "",
+   "hint": "Ученик говорит 4–6 предложений. Не перебивайте, ошибки разберите в конце. 5 минут.",
+   "items": [
+    {
+     "q": "Where do you live?",
+     "start": "I live in a city / town …"
+    },
+    {
+     "q": "What is there in your town?",
+     "start": "There is a …"
+    },
+    {
+     "q": "What are there a lot of?",
+     "start": "There are a lot of …"
+    },
+    {
+     "q": "What isn’t there?",
+     "start": "There isn’t a …"
+    },
+    {
+     "q": "What place do you want to see?",
+     "start": "I want to see …"
+    }
+   ],
+   "sub": "Расскажи о месте, где ты живёшь."
+  }
+ ]
+}

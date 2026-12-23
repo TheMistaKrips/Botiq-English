@@ -1,0 +1,72 @@
+{
+ "levels": [
+  {
+   "id": "level-2",
+   "title": "Уровень 2",
+   "sections": [
+    {
+     "id": "tech",
+     "title": "Гаджеты и интернет",
+     "lessons": [
+      "lesson-1",
+      "lesson-2"
+     ]
+    },
+    {
+     "id": "world",
+     "title": "Мир вокруг",
+     "lessons": [
+      "lesson-3",
+      "lesson-4"
+     ]
+    }
+   ]
+  }
+ ],
+ "lessons": {
+  "lesson-1": {
+   "number": 1,
+   "title": "My gadgets",
+   "ru": "Мои гаджеты",
+   "cover": "img/scenes/cover1.webp",
+   "tags": [
+    "12 слов",
+    "This is / These are"
+   ],
+   "color": "#1d5fe0"
+  },
+  "lesson-2": {
+   "number": 2,
+   "title": "Always online",
+   "ru": "Всегда онлайн",
+   "cover": "img/scenes/cover2.webp",
+   "tags": [
+    "8 выражений",
+    "He chats, how often"
+   ],
+   "color": "#7c3aed"
+  },
+  "lesson-3": {
+   "number": 3,
+   "title": "Places on the map",
+   "ru": "Места на карте",
+   "cover": "img/scenes/cover3.webp",
+   "tags": [
+    "12 слов",
+    "There is / There are"
+   ],
+   "color": "#0f8a5f"
+  },
+  "lesson-4": {
+   "number": 4,
+   "title": "Big World Quiz",
+   "ru": "Большая викторина",
+   "cover": "img/scenes/cover4.webp",
+   "tags": [
+    "Повторение и сезоны",
+    "Is it a … or a …?"
+   ],
+   "color": "#c2410c"
+  }
+ }
+}

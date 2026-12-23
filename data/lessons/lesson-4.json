@@ -1,0 +1,1212 @@
+{
+ "id": "lesson-4",
+ "number": 4,
+ "cover": "img/scenes/cover4.webp",
+ "title": "Big World Quiz",
+ "ru": "Большая викторина",
+ "words": [
+  "winter",
+  "spring",
+  "summer",
+  "autumn",
+  "go-skiing",
+  "go-skating",
+  "go-hiking",
+  "go-fishing",
+  "go-swimming",
+  "ride-a-bike",
+  "go-camping",
+  "take-a-photo"
+ ],
+ "warm": {
+  "title": "What is your favourite season?",
+  "sub": "Расскажи, какое время года любишь и почему",
+  "example": "I like summer. I go swimming. And you?",
+  "pics": [
+   "winter",
+   "spring",
+   "summer",
+   "autumn",
+   "mountain",
+   "sea"
+  ],
+  "now": "спросите ученика, какое время года он любит.",
+  "hint": "Если не хватает слов, пусть покажет на картинку и назовёт место из прошлого урока. 3 минуты."
+ },
+ "video": {
+  "title": "The Big World Quiz",
+  "src": "video/tom-4-v2.mp4",
+  "audio": "audio/stories/tom-4.mp3",
+  "cover": "img/scenes/cover4.webp",
+  "lines": [
+   [
+    0.12,
+    1.78,
+    "Welcome to the Big World Quiz!",
+    "Добро пожаловать на викторину «Большой мир»!"
+   ],
+   [
+    2.56,
+    4.23,
+    "Our player today is Tom!",
+    "Сегодня играет Том!"
+   ],
+   [
+    4.96,
+    8.35,
+    "Question one. Is the Volga a river or a lake?",
+    "Вопрос 1. Волга — это река или озеро?"
+   ],
+   [
+    9.0,
+    9.68,
+    "It's a river!",
+    "Это река!"
+   ],
+   [
+    10.3,
+    10.85,
+    "Correct!",
+    "Верно!"
+   ],
+   [
+    11.4,
+    15.01,
+    "Question two. Is the Sahara a forest or a desert?",
+    "Вопрос 2. Сахара — это лес или пустыня?"
+   ],
+   [
+    15.7,
+    16.6,
+    "It's a forest!",
+    "Это лес!"
+   ],
+   [
+    17.17,
+    20.02,
+    "No, Tom! It's a desert. It's very hot there.",
+    "Нет, Том! Это пустыня. Там очень жарко."
+   ],
+   [
+    20.66,
+    23.92,
+    "Question three. Is Fuji a beach or a volcano?",
+    "Вопрос 3. Фудзи — это пляж или вулкан?"
+   ],
+   [
+    24.59,
+    26.23,
+    "It's a volcano! Boom!",
+    "Это вулкан! Бум!"
+   ],
+   [
+    26.81,
+    27.35,
+    "Correct!",
+    "Верно!"
+   ],
+   [
+    27.93,
+    29.76,
+    "And now, the last question.",
+    "А теперь последний вопрос."
+   ],
+   [
+    30.42,
+    31.94,
+    "Where do you go in winter, Tom?",
+    "Куда ты ездишь зимой, Том?"
+   ],
+   [
+    32.53,
+    35.79,
+    "In winter I go to the mountains. I go skiing!",
+    "Зимой я езжу в горы. Катаюсь на лыжах!"
+   ],
+   [
+    36.42,
+    37.87,
+    "And where do you go in summer?",
+    "А летом куда?"
+   ],
+   [
+    38.55,
+    41.44,
+    "In summer I go to the beach. I swim in the sea!",
+    "Летом я езжу на пляж. Плаваю в море!"
+   ],
+   [
+    42.07,
+    44.29,
+    "Really, Tom? You don't like water!",
+    "Правда, Том? Ты же не любишь воду!"
+   ],
+   [
+    44.94,
+    47.27,
+    "OK, OK! I sleep on the beach.",
+    "Ладно, ладно! Я сплю на пляже»."
+   ],
+   [
+    47.88,
+    50.13,
+    "Well done! Tom is the winner!",
+    "Молодец! Том победил!"
+   ],
+   [
+    50.79,
+    53.42,
+    "And here is your prize. A big fish!",
+    "А вот твой приз. Большая рыба!"
+   ],
+   [
+    54.07,
+    54.65,
+    "Bye-bye!",
+    "Пока-пока!"
+   ]
+  ],
+  "questions": [
+   "Is the Volga a river or a lake?",
+   "Which question is hard for Tom?",
+   "What is Tom’s prize?"
+  ],
+  "answers": "a river; question two, about the Sahara; a big fish"
+ },
+ "rule": {
+  "title": "Выбираем из двух",
+  "cols": [
+   {
+    "head": "Is it a … or a …?",
+    "label": "Вопрос с выбором",
+    "pics": [
+     "lake"
+    ],
+    "ex": "Is it a sea or a lake? It’s a lake.",
+    "note": "В ответе одно из двух, без yes и no"
+   },
+   {
+    "head": "Do you …?",
+    "label": "Вопрос о делах",
+    "pics": [
+     "go-skiing"
+    ],
+    "ex": "Where do you go in winter?",
+    "note": "В вопросе стоит do"
+   }
+  ],
+  "extra": {
+   "title": "Да и нет",
+   "rows": [
+    [
+     "+",
+     "делаю",
+     "In winter I go skiing."
+    ],
+    [
+     "−",
+     "не делаю",
+     "I don’t go swimming in winter."
+    ],
+    [
+     "?",
+     "спрашиваем",
+     "Do you go fishing in summer?"
+    ]
+   ]
+  },
+  "now": "задайте друг другу по два вопроса с or.",
+  "hint": "Напомните: in winter, in summer без the. Попросите ученика придумать вопрос с or для вас. 4 минуты."
+ },
+ "tasks": [
+  {
+   "id": "listen",
+   "type": "pick",
+   "name": "Послушай и выбери",
+   "title": "Послушай и выбери картинку",
+   "now": "послушай и нажми на картинку. Сначала слова, потом целые фразы.",
+   "tip": "Послушай до конца: сначала говорят, чего НЕ делают.",
+   "hint": "Включайте фразу два раза. Обратите внимание на don’t: это ловушка.",
+   "items": [
+    {
+     "audio": "island",
+     "opts": [
+      "@island",
+      "@lake",
+      "@beach",
+      "@river"
+     ],
+     "a": 0,
+     "say": "island",
+     "word": "island"
+    },
+    {
+     "audio": "volcano",
+     "opts": [
+      "@volcano",
+      "@mountain",
+      "@desert",
+      "@waterfall"
+     ],
+     "a": 0,
+     "say": "volcano",
+     "word": "volcano"
+    },
+    {
+     "audio": "waterfall",
+     "opts": [
+      "@waterfall",
+      "@river",
+      "@sea",
+      "@lake"
+     ],
+     "a": 0,
+     "say": "waterfall",
+     "word": "waterfall"
+    },
+    {
+     "audio": "phrases/listen-4-1",
+     "opts": [
+      "@go-hiking",
+      "@go-skiing",
+      "@go-skating",
+      "@go-swimming"
+     ],
+     "q": "What does Nina do in winter?",
+     "a": 0,
+     "say": "Nina goes hiking. She doesn’t go skiing.",
+     "word": "go-hiking"
+    },
+    {
+     "audio": "phrases/listen-4-2",
+     "opts": [
+      "@go-fishing",
+      "@go-swimming",
+      "@ride-a-bike",
+      "@go-camping"
+     ],
+     "q": "What do they do at the lake?",
+     "a": 0,
+     "say": "They go fishing. They don’t swim.",
+     "word": "go-fishing"
+    },
+    {
+     "audio": "phrases/listen-4-3",
+     "opts": [
+      "@town",
+      "@city",
+      "@forest",
+      "@island"
+     ],
+     "q": "Where does Sam live?",
+     "a": 0,
+     "say": "Sam lives in a small town next to a river.",
+     "word": "town"
+    },
+    {
+     "audio": "phrases/listen-4-4",
+     "opts": [
+      "@go-skating",
+      "@go-skiing",
+      "@go-hiking",
+      "@go-fishing"
+     ],
+     "q": "What does this person do in winter?",
+     "a": 0,
+     "say": "This person goes skating with friends.",
+     "word": "go-skating"
+    },
+    {
+     "audio": "phrases/listen-4-5",
+     "opts": [
+      "@ride-a-bike",
+      "@go-camping",
+      "@take-a-photo",
+      "@go-fishing"
+     ],
+     "q": "What does this person do in the forest?",
+     "a": 0,
+     "say": "This person rides a bike in the forest.",
+     "word": "ride-a-bike"
+    }
+   ]
+  },
+  {
+   "id": "quiz",
+   "type": "pick",
+   "name": "Sea или lake?",
+   "title": "Что это за место?",
+   "now": "прочитай вопрос и нажми на картинку.",
+   "tip": "Вспомни прошлый урок.",
+   "hint": "После ответа спросите: Do you want to go there?",
+   "items": [
+    {
+     "q": "Is Baikal a sea or a lake?",
+     "opts": [
+      "@sea",
+      "@lake"
+     ],
+     "a": 1,
+     "say": "Baikal is a lake in Russia.",
+     "tip": "Вода там пресная, а вокруг берега.",
+     "word": "lake"
+    },
+    {
+     "q": "Is the Volga a river or a desert?",
+     "opts": [
+      "@river",
+      "@desert"
+     ],
+     "a": 0,
+     "say": "The Volga is a river.",
+     "tip": "По Волге ходят корабли.",
+     "word": "river"
+    },
+    {
+     "q": "Is the Sahara a forest or a desert?",
+     "opts": [
+      "@forest",
+      "@desert"
+     ],
+     "a": 1,
+     "say": "The Sahara is a desert in Africa.",
+     "tip": "Там очень жарко и много песка.",
+     "word": "desert"
+    },
+    {
+     "q": "Is Etna a volcano or a beach?",
+     "opts": [
+      "@volcano",
+      "@beach"
+     ],
+     "a": 0,
+     "say": "Etna is a volcano in Italy.",
+     "tip": "Над ним часто поднимается дым.",
+     "word": "volcano"
+    },
+    {
+     "q": "Is Moscow a city or an island?",
+     "opts": [
+      "@city",
+      "@island"
+     ],
+     "a": 0,
+     "say": "Moscow is a big city.",
+     "tip": "Там живут миллионы людей.",
+     "word": "city"
+    },
+    {
+     "q": "Is Sakhalin a mountain or an island?",
+     "opts": [
+      "@mountain",
+      "@island"
+     ],
+     "a": 1,
+     "say": "Sakhalin is an island in Russia.",
+     "tip": "Вокруг него вода.",
+     "word": "island"
+    },
+    {
+     "q": "Is Niagara a waterfall or a desert?",
+     "opts": [
+      "@waterfall",
+      "@desert"
+     ],
+     "a": 0,
+     "say": "Niagara is a very big waterfall.",
+     "tip": "Там вода падает вниз.",
+     "word": "waterfall"
+    },
+    {
+     "q": "Is the Nile a lake or a river?",
+     "opts": [
+      "@lake",
+      "@river"
+     ],
+     "a": 1,
+     "say": "The Nile is a long river in Africa.",
+     "tip": "Она течёт через весь Египет.",
+     "word": "river"
+    },
+    {
+     "q": "Is Everest a mountain or a sea?",
+     "opts": [
+      "@mountain",
+      "@sea"
+     ],
+     "a": 0,
+     "say": "Everest is a very high mountain.",
+     "tip": "Там всегда лежит снег.",
+     "word": "mountain"
+    },
+    {
+     "q": "Is the Gobi a sea or a desert?",
+     "opts": [
+      "@sea",
+      "@desert"
+     ],
+     "a": 1,
+     "say": "The Gobi is a desert in Asia.",
+     "tip": "Воды там почти нет.",
+     "word": "desert"
+    }
+   ]
+  },
+  {
+   "id": "letters",
+   "type": "letters",
+   "name": "Собери слово из букв",
+   "title": "Собери слово из букв",
+   "now": "собери слово: нажимай на буквы по порядку.",
+   "tip": "Проговори слово медленно. В autumn последняя буква не читается.",
+   "hint": "Пусть ученик называет буквы по-английски, пока собирает слово.",
+   "items": [
+    {
+     "word": "winter"
+    },
+    {
+     "word": "spring"
+    },
+    {
+     "word": "summer"
+    },
+    {
+     "word": "autumn"
+    },
+    {
+     "word": "river"
+    },
+    {
+     "word": "island"
+    }
+   ]
+  },
+  {
+   "id": "odd",
+   "type": "pick",
+   "name": "Найди лишнее",
+   "title": "Найди лишнее",
+   "now": "прочитай вопрос и выбери один ответ.",
+   "tip": "Прочитай вопрос ещё раз: в нём есть подсказка.",
+   "hint": "Попросите назвать по-английски все двенадцать месяцев или хотя бы летние.",
+   "items": [
+    {
+     "q": "Which one isn’t a season?",
+     "opts": [
+      "forest",
+      "summer",
+      "autumn",
+      "spring"
+     ],
+     "a": 0,
+     "say": "A forest is a place.",
+     "tip": "Времён года всего четыре."
+    },
+    {
+     "q": "You can’t do it in the snow.",
+     "opts": [
+      "go swimming",
+      "go skiing",
+      "go hiking",
+      "take a photo"
+     ],
+     "a": 0,
+     "say": "You go swimming in the water.",
+     "tip": "Snow значит «снег»."
+    },
+    {
+     "q": "You don’t need water for it.",
+     "opts": [
+      "ride a bike",
+      "go fishing",
+      "go swimming",
+      "go skating"
+     ],
+     "a": 0,
+     "say": "You don’t need water for a bike. And ice is water, too!",
+     "tip": "Лёд тоже вода."
+    },
+    {
+     "q": "Which month isn’t in summer?",
+     "opts": [
+      "March",
+      "June",
+      "July",
+      "August"
+     ],
+     "a": 0,
+     "say": "March is in spring.",
+     "tip": "Какой месяц весенний?"
+    },
+    {
+     "q": "Which month isn’t in winter?",
+     "opts": [
+      "October",
+      "December",
+      "January",
+      "February"
+     ],
+     "a": 0,
+     "say": "October is in autumn.",
+     "tip": "Какой месяц осенний?"
+    },
+    {
+     "q": "You don’t take it when you go camping.",
+     "opts": [
+      "a printer",
+      "a tent",
+      "a torch",
+      "water"
+     ],
+     "a": 0,
+     "say": "You don’t need a printer in the forest!",
+     "tip": "Tent — палатка, torch — фонарик."
+    },
+    {
+     "q": "Where can’t you go hiking?",
+     "opts": [
+      "in the sea",
+      "in the mountains",
+      "in the forest",
+      "near the river"
+     ],
+     "a": 0,
+     "say": "You go swimming in the sea.",
+     "tip": "Hiking — это поход пешком."
+    },
+    {
+     "q": "Which one isn’t a gadget?",
+     "opts": [
+      "a river",
+      "a laptop",
+      "a tablet",
+      "a camera"
+     ],
+     "a": 0,
+     "say": "A river is a place.",
+     "tip": "Вспомни первый урок."
+    }
+   ]
+  },
+  {
+   "id": "seasons",
+   "type": "pick",
+   "name": "Времена года",
+   "title": "Какое это время года?",
+   "now": "прочитай предложение и нажми на картинку.",
+   "tip": "Представь эту картину: какая там погода?",
+   "hint": "После ответа ученик добавляет одно своё предложение об этом времени года.",
+   "items": [
+    {
+     "q": "It is cold and there is a lot of snow.",
+     "opts": [
+      "@winter",
+      "@spring",
+      "@summer",
+      "@autumn"
+     ],
+     "a": 0,
+     "say": "It is winter.",
+     "word": "winter",
+     "tip": "Snow значит «снег»."
+    },
+    {
+     "q": "The leaves are red and yellow.",
+     "opts": [
+      "@autumn",
+      "@winter",
+      "@spring",
+      "@summer"
+     ],
+     "a": 0,
+     "say": "It is autumn.",
+     "word": "autumn",
+     "tip": "Leaves значит «листья»."
+    },
+    {
+     "q": "It is hot. There is no school!",
+     "opts": [
+      "@summer",
+      "@winter",
+      "@spring",
+      "@autumn"
+     ],
+     "a": 0,
+     "say": "It is summer.",
+     "word": "summer",
+     "tip": "Когда самые длинные каникулы?"
+    },
+    {
+     "q": "The snow goes away and flowers come.",
+     "opts": [
+      "@spring",
+      "@winter",
+      "@summer",
+      "@autumn"
+     ],
+     "a": 0,
+     "say": "It is spring.",
+     "word": "spring",
+     "tip": "Flowers значит «цветы»."
+    },
+    {
+     "q": "We go swimming in the sea.",
+     "opts": [
+      "@summer",
+      "@winter",
+      "@spring",
+      "@autumn"
+     ],
+     "a": 0,
+     "say": "We go swimming in summer.",
+     "word": "summer",
+     "tip": "Когда вода тёплая?"
+    },
+    {
+     "q": "We make a snowman.",
+     "opts": [
+      "@winter",
+      "@spring",
+      "@summer",
+      "@autumn"
+     ],
+     "a": 0,
+     "say": "We make a snowman in winter.",
+     "word": "winter",
+     "tip": "Snowman значит «снеговик»."
+    },
+    {
+     "q": "We go back to school in September.",
+     "opts": [
+      "@autumn",
+      "@winter",
+      "@spring",
+      "@summer"
+     ],
+     "a": 0,
+     "say": "September is in autumn.",
+     "word": "autumn",
+     "tip": "Сентябрь — это какое время года?"
+    },
+    {
+     "q": "It is March. The trees are pink and white.",
+     "opts": [
+      "@spring",
+      "@winter",
+      "@summer",
+      "@autumn"
+     ],
+     "a": 0,
+     "say": "March is in spring.",
+     "word": "spring",
+     "tip": "Когда цветут деревья?"
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "type": "pick",
+   "name": "Правда или нет",
+   "title": "Правда или нет?",
+   "now": "прочитай предложение и реши, правда это или нет.",
+   "tip": "Прочитай предложение ещё раз и представь его.",
+   "hint": "Если предложение неверное, попросите исправить его вслух.",
+   "items": [
+    {
+     "q": "People go skiing in winter.",
+     "img": "go-skiing",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, there is snow in winter."
+    },
+    {
+     "q": "You need a bike to go fishing.",
+     "img": "go-fishing",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, you need a fishing rod."
+    },
+    {
+     "q": "You can go swimming in a lake.",
+     "img": "lake",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, you can swim in a lake in summer."
+    },
+    {
+     "q": "July is in spring.",
+     "img": "summer",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, July is in summer."
+    },
+    {
+     "q": "Spring comes after winter.",
+     "img": "spring",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, spring comes after winter."
+    },
+    {
+     "q": "You go skating in the desert.",
+     "img": "go-skating",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, you go skating on ice."
+    },
+    {
+     "q": "When you go camping, you sleep in a tent.",
+     "img": "go-camping",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, you sleep in a tent."
+    },
+    {
+     "q": "There are five seasons in a year.",
+     "img": "autumn",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, there are four seasons."
+    }
+   ]
+  },
+  {
+   "id": "grammar1",
+   "type": "pick",
+   "name": "Is it a … or a …?",
+   "title": "Выбери правильный ответ",
+   "now": "посмотри на картинку и выбери ответ на вопрос.",
+   "tip": "На вопрос с or не отвечают yes или no.",
+   "hint": "Прочитайте вопросы по очереди: ученик спрашивает, вы отвечаете.",
+   "items": [
+    {
+     "q": "Is it a river or a lake?",
+     "img": "river",
+     "opts": [
+      "It’s a river.",
+      "It’s a lake.",
+      "Yes, it is."
+     ],
+     "a": 0,
+     "say": "It’s a river.",
+     "tip": "На вопрос с or не отвечают yes или no: нужно назвать одно из двух."
+    },
+    {
+     "q": "Is it a town or a city?",
+     "img": "city",
+     "opts": [
+      "It’s a city.",
+      "It’s a town.",
+      "No, it isn’t."
+     ],
+     "a": 0,
+     "say": "It’s a city.",
+     "tip": "На вопрос с or не отвечают yes или no: нужно назвать одно из двух."
+    },
+    {
+     "q": "Is it winter or summer?",
+     "img": "winter",
+     "opts": [
+      "It’s winter.",
+      "It’s summer.",
+      "Yes, it is."
+     ],
+     "a": 0,
+     "say": "It’s winter.",
+     "tip": "На вопрос с or не отвечают yes или no: нужно назвать одно из двух."
+    },
+    {
+     "q": "Is it a volcano or a mountain?",
+     "img": "volcano",
+     "opts": [
+      "It’s a volcano.",
+      "It’s a mountain.",
+      "Yes, it is."
+     ],
+     "a": 0,
+     "say": "It’s a volcano.",
+     "tip": "На вопрос с or не отвечают yes или no: нужно назвать одно из двух."
+    },
+    {
+     "q": "Is Tom on the table or under the table?",
+     "img": "scene:tom-under",
+     "opts": [
+      "He’s under the table.",
+      "He’s on the table.",
+      "Yes, he is."
+     ],
+     "a": 0,
+     "say": "He’s under the table.",
+     "tip": "На вопрос с or не отвечают yes или no: нужно назвать одно из двух."
+    },
+    {
+     "q": "Is it a tablet or a laptop?",
+     "img": "laptop",
+     "opts": [
+      "It’s a laptop.",
+      "It’s a tablet.",
+      "No, it isn’t."
+     ],
+     "a": 0,
+     "say": "It’s a laptop.",
+     "tip": "На вопрос с or не отвечают yes или no: нужно назвать одно из двух."
+    },
+    {
+     "q": "Is it spring or autumn?",
+     "img": "autumn",
+     "opts": [
+      "It’s autumn.",
+      "It’s spring.",
+      "Yes, it is."
+     ],
+     "a": 0,
+     "say": "It’s autumn.",
+     "tip": "На вопрос с or не отвечают yes или no: нужно назвать одно из двух."
+    },
+    {
+     "q": "Is it an island or a beach?",
+     "img": "island",
+     "opts": [
+      "It’s an island.",
+      "It’s a beach.",
+      "Yes, it is."
+     ],
+     "a": 0,
+     "say": "It’s an island.",
+     "tip": "На вопрос с or не отвечают yes или no: нужно назвать одно из двух."
+    }
+   ],
+   "rule": true
+  },
+  {
+   "id": "grammar2",
+   "type": "pick",
+   "name": "Do или don’t?",
+   "title": "Do или don’t?",
+   "now": "выбери слово, которое подходит в пропуск.",
+   "tip": "Это вопрос, «да» или «нет»?",
+   "hint": "Попросите ответить на вопросы о себе.",
+   "items": [
+    {
+     "gap": "Where ___ you go in summer?",
+     "img": "summer",
+     "opts": [
+      "do",
+      "don’t"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Where do you go in summer?",
+     "tip": "Это вопрос: в нём стоит do."
+    },
+    {
+     "gap": "I ___ go swimming in winter. It’s cold!",
+     "img": "winter",
+     "opts": [
+      "do",
+      "don’t"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "I don’t go swimming in winter. It’s cold!",
+     "tip": "Холодно. Значит, я этого не делаю."
+    },
+    {
+     "gap": "___ you go skiing in the mountains?",
+     "img": "go-skiing",
+     "opts": [
+      "do",
+      "don’t"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "do you go skiing in the mountains?",
+     "tip": "Это вопрос: в нём стоит do."
+    },
+    {
+     "gap": "We ___ go fishing. We don’t like fish.",
+     "img": "go-fishing",
+     "opts": [
+      "do",
+      "don’t"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "We don’t go fishing. We don’t like fish.",
+     "tip": "Рыбу мы не любим. Значит, не ходим."
+    },
+    {
+     "gap": "What ___ they do in autumn?",
+     "img": "autumn",
+     "opts": [
+      "do",
+      "don’t"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "What do they do in autumn?",
+     "tip": "Это вопрос: в нём стоит do."
+    },
+    {
+     "gap": "They live near the sea, so they ___ need a swimming pool.",
+     "img": "go-swimming",
+     "opts": [
+      "do",
+      "don’t"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "They live near the sea, so they don’t need a swimming pool.",
+     "tip": "Море рядом, бассейн не нужен."
+    },
+    {
+     "gap": "— Do you like camping? — Yes, I ___.",
+     "img": "go-camping",
+     "opts": [
+      "do",
+      "don’t"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "— Do you like camping? — Yes, I do.",
+     "tip": "После yes ответ положительный."
+    },
+    {
+     "gap": "— Do you ride a bike in winter? — No, I ___.",
+     "img": "ride-a-bike",
+     "opts": [
+      "do",
+      "don’t"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "— Do you ride a bike in winter? — No, I don’t.",
+     "tip": "После no ответ отрицательный."
+    }
+   ],
+   "rule": true
+  },
+  {
+   "id": "order",
+   "type": "order",
+   "name": "Собери вопрос",
+   "title": "Собери вопрос",
+   "now": "нажимай на слова по порядку, чтобы получился вопрос.",
+   "tip": "Начни с вопросительного слова, с Do или с Is.",
+   "hint": "После каждого вопроса ученик сам на него отвечает.",
+   "items": [
+    {
+     "ru": "Это река или озеро?",
+     "img": "river",
+     "say": "Is it a river or a lake?"
+    },
+    {
+     "ru": "Куда ты ездишь летом?",
+     "img": "summer",
+     "say": "Where do you go in summer?"
+    },
+    {
+     "ru": "Что ты делаешь зимой?",
+     "img": "winter",
+     "say": "What do you do in winter?"
+    },
+    {
+     "ru": "Ты любишь кататься на лыжах?",
+     "img": "go-skiing",
+     "say": "Do you like skiing?"
+    },
+    {
+     "ru": "Есть ли озеро рядом с твоим городом?",
+     "img": "lake",
+     "say": "Is there a lake near your town?"
+    },
+    {
+     "ru": "Как часто ты катаешься на велосипеде?",
+     "img": "ride-a-bike",
+     "say": "How often do you ride a bike?"
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "type": "pick",
+   "name": "Прочитай и ответь",
+   "title": "Прочитай и ответь",
+   "now": "прочитай текст и ответь на вопрос.",
+   "tip": "Ответ точно есть в тексте.",
+   "hint": "Сначала ученик читает текст вслух, потом отвечает.",
+   "items": [
+    {
+     "q": "Where does Mark live?",
+     "opts": [
+      "near the mountains",
+      "near the sea",
+      "in the desert"
+     ],
+     "a": 0,
+     "say": "Mark lives near the mountains.",
+     "tip": "Прочитай начало."
+    },
+    {
+     "q": "What does Mark do in winter?",
+     "opts": [
+      "He goes skiing.",
+      "He goes swimming.",
+      "He goes fishing."
+     ],
+     "a": 0,
+     "say": "In winter he goes skiing every weekend.",
+     "tip": "Найди слово winter."
+    },
+    {
+     "q": "What does Lena never do?",
+     "opts": [
+      "go skiing",
+      "go swimming",
+      "take photos"
+     ],
+     "a": 0,
+     "say": "She never goes skiing. There is no snow in her city.",
+     "tip": "Найди слово never."
+    },
+    {
+     "q": "Where do they meet in summer?",
+     "opts": [
+      "at a lake camp",
+      "in Mark’s town",
+      "at school"
+     ],
+     "a": 0,
+     "say": "They meet at a camp near a lake.",
+     "tip": "Найди слово camp."
+    },
+    {
+     "q": "What do they do together?",
+     "opts": [
+      "They go hiking and take photos.",
+      "They surf the Internet.",
+      "They go skating."
+     ],
+     "a": 0,
+     "say": "They go hiking and take photos.",
+     "tip": "Прочитай последний абзац."
+    }
+   ],
+   "text": {
+    "title": "Two friends, two places",
+    "body": [
+     "Mark lives in a small town near the mountains. In winter there is a lot of snow, and he goes skiing every weekend. He doesn’t like hot summers.",
+     "Lena lives in a big city near the sea. She goes swimming from May to October. She never goes skiing, because there is no snow in her city.",
+     "They are good friends. How? They meet every summer at a camp near a lake. They go hiking and take a lot of photos. In winter they chat online and wait for summer."
+    ]
+   }
+  },
+  {
+   "id": "write",
+   "type": "type",
+   "name": "Напиши слово",
+   "title": "Напиши слово",
+   "now": "напиши слово по-английски и нажми «Проверить».",
+   "tip": "Проверь буквы. В swimming две m, в skiing две i.",
+   "hint": "Обратите внимание на двойные буквы: summer, swimming, skiing.",
+   "items": [
+    {
+     "word": "winter"
+    },
+    {
+     "word": "spring"
+    },
+    {
+     "word": "summer"
+    },
+    {
+     "word": "autumn"
+    },
+    {
+     "gap": "go ___",
+     "ans": "fishing",
+     "word": "go-fishing"
+    },
+    {
+     "gap": "ride a ___",
+     "ans": "bike",
+     "word": "ride-a-bike"
+    },
+    {
+     "gap": "go ___",
+     "ans": "skiing",
+     "word": "go-skiing"
+    },
+    {
+     "gap": "go ___",
+     "ans": "swimming",
+     "word": "go-swimming"
+    }
+   ]
+  },
+  {
+   "id": "speak",
+   "type": "speak",
+   "name": "Викторина",
+   "title": "Quiz time: it’s about you!",
+   "now": "говори вслух по карточкам и отмечай, что уже рассказал.",
+   "tip": "",
+   "hint": "Последнюю карточку ученик задаёт вам: ответьте и попросите придумать ещё одну. 5 минут.",
+   "items": [
+    {
+     "q": "Is your home in a city or a town?",
+     "start": "It’s in a …"
+    },
+    {
+     "q": "Where do you go in summer?",
+     "start": "In summer I go to …"
+    },
+    {
+     "q": "What do you do in winter?",
+     "start": "In winter I go …"
+    },
+    {
+     "q": "What don’t you like?",
+     "start": "I don’t like …"
+    },
+    {
+     "q": "Now ask a question with “or”!",
+     "start": "Is it a … or a …?"
+    }
+   ],
+   "sub": "Ответь на вопросы викторины о себе."
+  }
+ ]
+}

@@ -1,0 +1,1269 @@
+{
+ "id": "lesson-2",
+ "number": 2,
+ "cover": "img/scenes/cover2.webp",
+ "title": "Always online",
+ "ru": "Всегда онлайн",
+ "words": [
+  "chat-online",
+  "download-a-song",
+  "send-an-email",
+  "surf-the-internet",
+  "take-a-photo",
+  "take-a-selfie",
+  "talk-on-the-phone",
+  "text-a-friend"
+ ],
+ "warm": {
+  "title": "What do you do on your phone?",
+  "sub": "Расскажи, что делаешь в телефоне каждый день",
+  "example": "I text my friends and watch videos. And you?",
+  "pics": [
+   "mobile-phone",
+   "text-a-friend",
+   "take-a-selfie",
+   "download-a-song",
+   "chat-online",
+   "surf-the-internet"
+  ],
+  "now": "спросите ученика, что он делает в телефоне.",
+  "hint": "Подойдут и отдельные слова: games, music, videos. Ошибки пока не исправляйте. 3 минуты."
+ },
+ "video": {
+  "title": "Tom is online",
+  "src": "video/tom-2-v2.mp4",
+  "audio": "audio/stories/tom-2.mp3",
+  "cover": "img/scenes/cover2.webp",
+  "lines": [
+   [
+    0.11,
+    4.35,
+    "Good morning! Tom has got a mobile phone.",
+    "Доброе утро! У Тома есть телефон."
+   ],
+   [
+    4.89,
+    7.0,
+    "Tom takes a selfie. Click!",
+    "Том делает селфи. Щёлк!"
+   ],
+   [
+    7.64,
+    9.44,
+    "He texts a friend.",
+    "Он пишет сообщение другу."
+   ],
+   [
+    10.01,
+    11.94,
+    "Hi, Bella! It's me, Tom!",
+    "Привет, Белла! Это я, Том!"
+   ],
+   [
+    12.6,
+    13.55,
+    "Hi, Tom! Nice photo!",
+    "Привет, Том! Классное фото!"
+   ],
+   [
+    14.18,
+    15.6,
+    "They chat online.",
+    "Они общаются онлайн."
+   ],
+   [
+    16.1,
+    17.98,
+    "Tom downloads a song. La, la, la!",
+    "Том скачивает песню. Ля-ля-ля!"
+   ],
+   [
+    18.64,
+    22.44,
+    "He surfs the Internet. Fish, fish, fish!",
+    "Он сидит в интернете. Рыба, рыба, рыба!"
+   ],
+   [
+    23.12,
+    24.13,
+    "He sends an email.",
+    "Он отправляет письмо."
+   ],
+   [
+    24.7,
+    25.77,
+    "Ten fish, please!",
+    "Десять рыбок, пожалуйста!"
+   ],
+   [
+    26.54,
+    27.91,
+    "Then he talks on the phone.",
+    "Потом он говорит по телефону."
+   ],
+   [
+    28.63,
+    31.77,
+    "Hello? Yes! Ten big fish, please!",
+    "Алло? Да! Десять больших рыб, пожалуйста!"
+   ],
+   [
+    32.57,
+    35.52,
+    "How often does Tom use his phone? Always!",
+    "Как часто Том сидит в телефоне? Всегда!"
+   ],
+   [
+    36.27,
+    37.86,
+    "Uh-oh! The phone is off.",
+    "Ой! Телефон выключился."
+   ],
+   [
+    38.62,
+    41.58,
+    "No songs. No Internet. Tom is sad.",
+    "Ни песен, ни интернета. Том грустит."
+   ],
+   [
+    42.27,
+    43.74,
+    "Knock, knock! Who's there?",
+    "Тук-тук! Кто там?"
+   ],
+   [
+    44.41,
+    45.04,
+    "It's Bella!",
+    "Это Белла!"
+   ],
+   [
+    45.75,
+    47.31,
+    "Hi, Tom! Let's play!",
+    "Привет, Том! Давай играть!"
+   ],
+   [
+    48.11,
+    50.74,
+    "Phones are fun. But friends are better!",
+    "Телефон — это весело. Но друзья лучше!"
+   ],
+   [
+    51.39,
+    51.93,
+    "Bye-bye!",
+    "Пока-пока!"
+   ]
+  ],
+  "questions": [
+   "How often does Tom use his phone?",
+   "Why is Tom sad?",
+   "Who comes to Tom’s house?"
+  ],
+  "answers": "always; the phone is off; Bella"
+ },
+ "rule": {
+  "title": "I chat, he chats",
+  "cols": [
+   {
+    "head": "I chat",
+    "label": "I, you, we, they",
+    "pics": [
+     "chat-online"
+    ],
+    "ex": "I chat online.",
+    "note": "Глагол без изменений"
+   },
+   {
+    "head": "He chats",
+    "label": "He, she, it",
+    "pics": [
+     "chat-online"
+    ],
+    "ex": "Tom chats online.",
+    "note": "К глаголу добавляем s"
+   }
+  ],
+  "extra": {
+   "title": "Как часто?",
+   "rows": [
+    [
+     "always",
+     "всегда",
+     "Tom always texts his friends."
+    ],
+    [
+     "often",
+     "часто",
+     "He often takes selfies."
+    ],
+    [
+     "sometimes",
+     "иногда",
+     "He sometimes downloads songs."
+    ],
+    [
+     "never",
+     "никогда",
+     "He never sends emails."
+    ]
+   ]
+  },
+  "now": "сравните I и he, потом скажите, как часто вы это делаете.",
+  "hint": "Слова always, often, sometimes, never стоят перед глаголом: I never send emails. Попросите ученика сказать четыре предложения о себе. 4 минуты."
+ },
+ "tasks": [
+  {
+   "id": "listen",
+   "type": "pick",
+   "name": "Послушай и выбери",
+   "title": "Послушай и выбери картинку",
+   "now": "послушай слово и нажми на картинку.",
+   "tip": "Послушай ещё раз и повтори фразу вслух.",
+   "hint": "После каждого ответа ученик повторяет фразу целиком.",
+   "items": [
+    {
+     "audio": "take-a-selfie",
+     "opts": [
+      "@take-a-selfie",
+      "@take-a-photo",
+      "@chat-online",
+      "@text-a-friend"
+     ],
+     "a": 0,
+     "say": "take a selfie",
+     "word": "take-a-selfie"
+    },
+    {
+     "audio": "send-an-email",
+     "opts": [
+      "@send-an-email",
+      "@text-a-friend",
+      "@surf-the-internet",
+      "@download-a-song"
+     ],
+     "a": 0,
+     "say": "send an email",
+     "word": "send-an-email"
+    },
+    {
+     "audio": "talk-on-the-phone",
+     "opts": [
+      "@talk-on-the-phone",
+      "@chat-online",
+      "@text-a-friend",
+      "@take-a-selfie"
+     ],
+     "a": 0,
+     "say": "talk on the phone",
+     "word": "talk-on-the-phone"
+    },
+    {
+     "audio": "download-a-song",
+     "opts": [
+      "@download-a-song",
+      "@surf-the-internet",
+      "@send-an-email",
+      "@talk-on-the-phone"
+     ],
+     "a": 0,
+     "say": "download a song",
+     "word": "download-a-song"
+    },
+    {
+     "audio": "chat-online",
+     "opts": [
+      "@chat-online",
+      "@talk-on-the-phone",
+      "@take-a-photo",
+      "@send-an-email"
+     ],
+     "a": 0,
+     "say": "chat online",
+     "word": "chat-online"
+    },
+    {
+     "audio": "surf-the-internet",
+     "opts": [
+      "@surf-the-internet",
+      "@download-a-song",
+      "@chat-online",
+      "@take-a-selfie"
+     ],
+     "a": 0,
+     "say": "surf the Internet",
+     "word": "surf-the-internet"
+    },
+    {
+     "audio": "text-a-friend",
+     "opts": [
+      "@text-a-friend",
+      "@send-an-email",
+      "@talk-on-the-phone",
+      "@surf-the-internet"
+     ],
+     "a": 0,
+     "say": "text a friend",
+     "word": "text-a-friend"
+    },
+    {
+     "audio": "take-a-photo",
+     "opts": [
+      "@take-a-photo",
+      "@take-a-selfie",
+      "@download-a-song",
+      "@send-an-email"
+     ],
+     "a": 0,
+     "say": "take a photo",
+     "word": "take-a-photo"
+    }
+   ]
+  },
+  {
+   "id": "match",
+   "type": "match",
+   "name": "Фраза и картинка",
+   "title": "Соедини фразу и картинку",
+   "now": "нажми на слово, потом на его картинку.",
+   "tip": "Прочитай фразу вслух и посмотри на картинки ещё раз.",
+   "hint": "Попросите показать действие жестом: так фразы лучше запоминаются.",
+   "items": [
+    [
+     "chat-online",
+     "send-an-email",
+     "take-a-selfie",
+     "download-a-song"
+    ],
+    [
+     "surf-the-internet",
+     "text-a-friend",
+     "talk-on-the-phone",
+     "take-a-photo"
+    ]
+   ]
+  },
+  {
+   "id": "verbs",
+   "type": "pick",
+   "name": "Вставь пропущенное слово",
+   "title": "Какое слово пропущено?",
+   "now": "выбери слово, которое подходит в пропуск.",
+   "tip": "Посмотри на картинку: что здесь делают?",
+   "hint": "Напомните: take a photo, а не make a photo. Это частая ошибка.",
+   "items": [
+    {
+     "gap": "___ a song",
+     "img": "download-a-song",
+     "opts": [
+      "download",
+      "text",
+      "talk"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "download a song",
+     "tip": "Песню скачивают."
+    },
+    {
+     "gap": "___ an email",
+     "img": "send-an-email",
+     "opts": [
+      "send",
+      "surf",
+      "chat"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "send an email",
+     "tip": "Письмо отправляют."
+    },
+    {
+     "gap": "___ the Internet",
+     "img": "surf-the-internet",
+     "opts": [
+      "surf",
+      "take",
+      "text"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "surf the Internet",
+     "tip": "Это слово значит ещё и «кататься на волнах»."
+    },
+    {
+     "gap": "___ a selfie",
+     "img": "take-a-selfie",
+     "opts": [
+      "take",
+      "make",
+      "send"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "take a selfie",
+     "tip": "По-русски мы «делаем» селфи, а по-английски его «берут»."
+    },
+    {
+     "gap": "___ on the phone",
+     "img": "talk-on-the-phone",
+     "opts": [
+      "talk",
+      "text",
+      "take"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "talk on the phone",
+     "tip": "По телефону говорят голосом."
+    },
+    {
+     "gap": "___ a friend",
+     "img": "text-a-friend",
+     "opts": [
+      "text",
+      "download",
+      "surf"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "text a friend",
+     "tip": "Другу пишут сообщение."
+    },
+    {
+     "gap": "chat ___",
+     "img": "chat-online",
+     "opts": [
+      "online",
+      "phone",
+      "email"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "chat online",
+     "tip": "Общаться в сети."
+    },
+    {
+     "gap": "take a ___",
+     "img": "take-a-photo",
+     "opts": [
+      "photo",
+      "song",
+      "friend"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "take a photo",
+     "tip": "На картинке фотоаппарат."
+    }
+   ]
+  },
+  {
+   "id": "odd",
+   "type": "pick",
+   "name": "Найди лишнее",
+   "title": "Найди лишнее",
+   "now": "прочитай вопрос и выбери один ответ.",
+   "tip": "Прочитай вопрос ещё раз: в нём есть подсказка.",
+   "hint": "Спросите, почему остальные три варианта подходят.",
+   "items": [
+    {
+     "q": "You can’t send it.",
+     "opts": [
+      "the sea",
+      "an email",
+      "a photo",
+      "a message"
+     ],
+     "a": 0,
+     "say": "You can’t send the sea!",
+     "tip": "Send значит «отправлять»."
+    },
+    {
+     "q": "You can’t download it.",
+     "opts": [
+      "a sandwich",
+      "a song",
+      "a game",
+      "a film"
+     ],
+     "a": 0,
+     "say": "You can’t download a sandwich.",
+     "tip": "Что нельзя скачать?"
+    },
+    {
+     "q": "You don’t need the Internet for it.",
+     "opts": [
+      "take a photo",
+      "chat online",
+      "send an email",
+      "download a song"
+     ],
+     "a": 0,
+     "say": "You can take a photo without the Internet.",
+     "tip": "Что получится сделать без интернета?"
+    },
+    {
+     "q": "You don’t write here.",
+     "opts": [
+      "talk on the phone",
+      "text a friend",
+      "send an email",
+      "chat online"
+     ],
+     "a": 0,
+     "say": "You talk on the phone. You don’t write.",
+     "tip": "Где нужен голос, а не буквы?"
+    },
+    {
+     "q": "You can’t text them.",
+     "opts": [
+      "your lamp",
+      "your friend",
+      "your mum",
+      "your teacher"
+     ],
+     "a": 0,
+     "say": "You can’t text your lamp.",
+     "tip": "Text значит «писать сообщение». Кто не ответит?"
+    },
+    {
+     "q": "Which word doesn’t go with “take”?",
+     "opts": [
+      "an email",
+      "a photo",
+      "a selfie",
+      "a picture"
+     ],
+     "a": 0,
+     "say": "You send an email.",
+     "tip": "Take a photo, take a selfie…"
+    },
+    {
+     "q": "Which word isn’t about time?",
+     "opts": [
+      "online",
+      "always",
+      "often",
+      "never"
+     ],
+     "a": 0,
+     "say": "Always, often and never tell us how often.",
+     "tip": "Три слова отвечают на вопрос «как часто?»."
+    },
+    {
+     "q": "Which one isn’t a gadget?",
+     "opts": [
+      "a song",
+      "a tablet",
+      "a laptop",
+      "a phone"
+     ],
+     "a": 0,
+     "say": "A song is music.",
+     "tip": "Это можно слушать, но нельзя взять в руки."
+    }
+   ]
+  },
+  {
+   "id": "sound",
+   "type": "pick",
+   "name": "Кто что делает?",
+   "title": "Что делает этот человек?",
+   "now": "послушай фразу до конца и выбери картинку.",
+   "tip": "Послушай ещё раз. Осторожно: в одной фразе есть ловушка со словом never.",
+   "hint": "Включайте фразу два раза. Потом ученик пересказывает её: Anna texts…",
+   "items": [
+    {
+     "audio": "phrases/listen-2-1",
+     "q": "What does Anna do after school?",
+     "opts": [
+      "@text-a-friend",
+      "@talk-on-the-phone",
+      "@send-an-email",
+      "@take-a-selfie"
+     ],
+     "a": 0,
+     "say": "Anna texts her friends after school.",
+     "word": "text-a-friend"
+    },
+    {
+     "audio": "phrases/listen-2-2",
+     "q": "What does Leo do?",
+     "opts": [
+      "@chat-online",
+      "@send-an-email",
+      "@download-a-song",
+      "@surf-the-internet"
+     ],
+     "a": 0,
+     "say": "Leo chats online. He never sends emails.",
+     "word": "chat-online"
+    },
+    {
+     "audio": "phrases/listen-2-3",
+     "q": "What does Mia do every day?",
+     "opts": [
+      "@download-a-song",
+      "@take-a-photo",
+      "@chat-online",
+      "@talk-on-the-phone"
+     ],
+     "a": 0,
+     "say": "Mia downloads songs every day.",
+     "word": "download-a-song"
+    },
+    {
+     "audio": "phrases/listen-2-4",
+     "q": "What does Dan sometimes do?",
+     "opts": [
+      "@take-a-selfie",
+      "@text-a-friend",
+      "@surf-the-internet",
+      "@send-an-email"
+     ],
+     "a": 0,
+     "say": "Dan sometimes takes selfies with his dog.",
+     "word": "take-a-selfie"
+    },
+    {
+     "audio": "phrases/listen-2-5",
+     "q": "What does Kate do on Sundays?",
+     "opts": [
+      "@talk-on-the-phone",
+      "@take-a-selfie",
+      "@chat-online",
+      "@download-a-song"
+     ],
+     "a": 0,
+     "say": "Kate talks on the phone with her grandma.",
+     "word": "talk-on-the-phone"
+    }
+   ]
+  },
+  {
+   "id": "truth",
+   "type": "pick",
+   "name": "Правда или нет",
+   "title": "Правда или нет?",
+   "now": "прочитай предложение и реши, правда это или нет.",
+   "tip": "Прочитай предложение ещё раз и представь его.",
+   "hint": "Если предложение неверное, попросите исправить его вслух.",
+   "items": [
+    {
+     "q": "A selfie is a photo of you.",
+     "img": "take-a-selfie",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, a selfie is a photo of you."
+    },
+    {
+     "q": "You need a camera to send an email.",
+     "img": "send-an-email",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, you need the Internet."
+    },
+    {
+     "q": "You can download a song from the Internet.",
+     "img": "download-a-song",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, you can."
+    },
+    {
+     "q": "You surf the Internet in the sea.",
+     "img": "surf-the-internet",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, you surf the Internet on a phone or a computer."
+    },
+    {
+     "q": "You text a friend with your voice.",
+     "img": "text-a-friend",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, you write a text."
+    },
+    {
+     "q": "You can chat online with two friends.",
+     "img": "chat-online",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, you can have a group chat."
+    },
+    {
+     "q": "You can take a photo with a mobile phone.",
+     "img": "take-a-photo",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Yes, mobile phones have got cameras."
+    },
+    {
+     "q": "You talk on the phone with your nose.",
+     "img": "talk-on-the-phone",
+     "opts": [
+      "True",
+      "False"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "No, you talk with your mouth!"
+    }
+   ]
+  },
+  {
+   "id": "grammar1",
+   "type": "pick",
+   "name": "I chat или He chats?",
+   "title": "С буквой s или без неё?",
+   "now": "выбери слово, которое подходит в пропуск.",
+   "tip": "Посмотри, кто это делает.",
+   "hint": "Попросите поменять I на he и сказать предложение ещё раз.",
+   "items": [
+    {
+     "gap": "Tom ___ a selfie.",
+     "img": "take-a-selfie",
+     "opts": [
+      "take",
+      "takes"
+     ],
+     "keep": false,
+     "a": 1,
+     "say": "Tom takes a selfie.",
+     "tip": "Кто это делает? He, she, it и одно имя: глагол с s."
+    },
+    {
+     "gap": "I ___ my friends every day.",
+     "img": "text-a-friend",
+     "opts": [
+      "text",
+      "texts"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "I text my friends every day.",
+     "tip": "I, you, we, they: глагол без s."
+    },
+    {
+     "gap": "My sister ___ online after school.",
+     "img": "chat-online",
+     "opts": [
+      "chat",
+      "chats"
+     ],
+     "keep": false,
+     "a": 1,
+     "say": "My sister chats online after school.",
+     "tip": "Кто это делает? He, she, it и одно имя: глагол с s."
+    },
+    {
+     "gap": "We ___ songs at home.",
+     "img": "download-a-song",
+     "opts": [
+      "download",
+      "downloads"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "We download songs at home.",
+     "tip": "I, you, we, they: глагол без s."
+    },
+    {
+     "gap": "My dad ___ emails at work.",
+     "img": "send-an-email",
+     "opts": [
+      "send",
+      "sends"
+     ],
+     "keep": false,
+     "a": 1,
+     "say": "My dad sends emails at work.",
+     "tip": "Кто это делает? He, she, it и одно имя: глагол с s."
+    },
+    {
+     "gap": "They ___ on the phone every evening.",
+     "img": "talk-on-the-phone",
+     "opts": [
+      "talk",
+      "talks"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "They talk on the phone every evening.",
+     "tip": "I, you, we, they: глагол без s."
+    },
+    {
+     "gap": "Bella ___ photos of her cat.",
+     "img": "take-a-photo",
+     "opts": [
+      "take",
+      "takes"
+     ],
+     "keep": false,
+     "a": 1,
+     "say": "Bella takes photos of her cat.",
+     "tip": "Кто это делает? He, she, it и одно имя: глагол с s."
+    },
+    {
+     "gap": "You ___ the Internet a lot.",
+     "img": "surf-the-internet",
+     "opts": [
+      "surf",
+      "surfs"
+     ],
+     "keep": false,
+     "a": 0,
+     "say": "You surf the Internet a lot.",
+     "tip": "I, you, we, they: глагол без s."
+    }
+   ],
+   "rule": true
+  },
+  {
+   "id": "grammar2",
+   "type": "pick",
+   "name": "Как часто?",
+   "title": "Always, often, sometimes или never?",
+   "now": "посмотри на таблицу и выбери, как часто это бывает.",
+   "tip": "Посчитай закрашенные дни в этой строке.",
+   "hint": "После задания спросите: And you? How often do you text your friends?",
+   "items": [
+    {
+     "gap": "Tom ___ texts his friends.",
+     "img": "text-a-friend",
+     "opts": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Tom always texts his friends.",
+     "tip": "Посчитай закрашенные дни в этой строке."
+    },
+    {
+     "gap": "Tom ___ takes selfies.",
+     "img": "take-a-selfie",
+     "opts": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "Tom often takes selfies.",
+     "tip": "Посчитай закрашенные дни в этой строке."
+    },
+    {
+     "gap": "Tom ___ downloads songs.",
+     "img": "download-a-song",
+     "opts": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "keep": true,
+     "a": 2,
+     "say": "Tom sometimes downloads songs.",
+     "tip": "Посчитай закрашенные дни в этой строке."
+    },
+    {
+     "gap": "Tom ___ sends emails.",
+     "img": "send-an-email",
+     "opts": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "keep": true,
+     "a": 3,
+     "say": "Tom never sends emails.",
+     "tip": "Посчитай закрашенные дни в этой строке."
+    },
+    {
+     "gap": "Bella ___ talks on the phone.",
+     "img": "talk-on-the-phone",
+     "opts": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "keep": true,
+     "a": 0,
+     "say": "Bella always talks on the phone.",
+     "tip": "Посчитай закрашенные дни в этой строке."
+    },
+    {
+     "gap": "Bella ___ takes photos.",
+     "img": "take-a-photo",
+     "opts": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "keep": true,
+     "a": 1,
+     "say": "Bella often takes photos.",
+     "tip": "Посчитай закрашенные дни в этой строке."
+    },
+    {
+     "gap": "Bella ___ chats online.",
+     "img": "chat-online",
+     "opts": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "keep": true,
+     "a": 2,
+     "say": "Bella sometimes chats online.",
+     "tip": "Посчитай закрашенные дни в этой строке."
+    },
+    {
+     "gap": "Bella ___ surfs the Internet.",
+     "img": "surf-the-internet",
+     "opts": [
+      "always",
+      "often",
+      "sometimes",
+      "never"
+     ],
+     "keep": true,
+     "a": 3,
+     "say": "Bella never surfs the Internet.",
+     "tip": "Посчитай закрашенные дни в этой строке."
+    }
+   ],
+   "table": {
+    "title": "Tom and Bella: one week",
+    "days": [
+     "Mo",
+     "Tu",
+     "We",
+     "Th",
+     "Fr",
+     "Sa",
+     "Su"
+    ],
+    "rows": [
+     {
+      "who": "Tom",
+      "what": "text friends",
+      "id": "text-a-friend",
+      "n": 7
+     },
+     {
+      "who": "Tom",
+      "what": "take selfies",
+      "id": "take-a-selfie",
+      "n": 5
+     },
+     {
+      "who": "Tom",
+      "what": "download songs",
+      "id": "download-a-song",
+      "n": 2
+     },
+     {
+      "who": "Tom",
+      "what": "send emails",
+      "id": "send-an-email",
+      "n": 0
+     },
+     {
+      "who": "Bella",
+      "what": "talk on the phone",
+      "id": "talk-on-the-phone",
+      "n": 7
+     },
+     {
+      "who": "Bella",
+      "what": "take photos",
+      "id": "take-a-photo",
+      "n": 5
+     },
+     {
+      "who": "Bella",
+      "what": "chat online",
+      "id": "chat-online",
+      "n": 2
+     },
+     {
+      "who": "Bella",
+      "what": "surf the Internet",
+      "id": "surf-the-internet",
+      "n": 0
+     }
+    ],
+    "key": "7 дней — always, 5 — often, 2 — sometimes, 0 — never"
+   },
+   "rule": true
+  },
+  {
+   "id": "order",
+   "type": "order",
+   "name": "Собери предложение",
+   "title": "Собери предложение",
+   "now": "нажимай на слова по порядку, чтобы получилось предложение.",
+   "tip": "Always, often, sometimes и never стоят перед глаголом.",
+   "hint": "После каждого предложения ученик говорит, правда ли это про него.",
+   "items": [
+    {
+     "ru": "Том часто делает селфи.",
+     "img": "take-a-selfie",
+     "say": "Tom often takes selfies."
+    },
+    {
+     "ru": "Я никогда не отправляю письма.",
+     "img": "send-an-email",
+     "say": "I never send emails."
+    },
+    {
+     "ru": "Моя мама всегда говорит по телефону.",
+     "img": "talk-on-the-phone",
+     "say": "My mum always talks on the phone."
+    },
+    {
+     "ru": "Мы иногда общаемся онлайн.",
+     "img": "chat-online",
+     "say": "We sometimes chat online.",
+     "alt": [
+      "Sometimes we chat online"
+     ]
+    },
+    {
+     "ru": "Он скачивает песни каждый день.",
+     "img": "download-a-song",
+     "say": "He downloads songs every day.",
+     "alt": [
+      "Every day he downloads songs"
+     ]
+    },
+    {
+     "ru": "Как часто ты пишешь друзьям?",
+     "img": "text-a-friend",
+     "say": "How often do you text your friends?"
+    }
+   ]
+  },
+  {
+   "id": "read",
+   "type": "pick",
+   "name": "Прочитай переписку",
+   "title": "Прочитай переписку",
+   "now": "прочитай текст и ответь на вопрос.",
+   "tip": "Ответ точно есть в переписке.",
+   "hint": "Прочитайте переписку по ролям, потом ученик отвечает на вопросы.",
+   "items": [
+    {
+     "q": "Where is Alex?",
+     "opts": [
+      "at his grandma’s house",
+      "at school",
+      "at the cinema"
+     ],
+     "a": 0,
+     "say": "Alex is at his grandma’s house.",
+     "tip": "Прочитай второе сообщение."
+    },
+    {
+     "q": "What is the problem?",
+     "opts": [
+      "There is no Internet.",
+      "His phone is old.",
+      "It’s cold there."
+     ],
+     "a": 0,
+     "say": "There is no Internet at Grandma’s house.",
+     "tip": "Alex пишет об этом сразу после слова grandma."
+    },
+    {
+     "q": "How often does Alex’s grandma send emails?",
+     "opts": [
+      "never",
+      "always",
+      "often"
+     ],
+     "a": 0,
+     "say": "She never sends emails.",
+     "tip": "Найди слово emails."
+    },
+    {
+     "q": "What do Alex and his grandma do in the evening?",
+     "opts": [
+      "They talk and play cards.",
+      "They surf the Internet.",
+      "They download films."
+     ],
+     "a": 0,
+     "say": "They talk and play cards.",
+     "tip": "Найди слово evening."
+    },
+    {
+     "q": "What does Alex send to Zoe?",
+     "opts": [
+      "a photo",
+      "a song",
+      "an email"
+     ],
+     "a": 0,
+     "say": "Alex sends a photo of his grandma’s cat.",
+     "tip": "Прочитай последние сообщения."
+    }
+   ],
+   "text": {
+    "title": "Zoe and Alex",
+    "chat": [
+     [
+      "Zoe",
+      "Hi Alex! You are never offline. Where are you today?"
+     ],
+     [
+      "Alex",
+      "Hi! I’m at my grandma’s house. There is no Internet here! I’m texting from the garden."
+     ],
+     [
+      "Zoe",
+      "Oh no! And how does she send emails?"
+     ],
+     [
+      "Alex",
+      "She never sends emails. She always talks on the phone. It’s big and red!"
+     ],
+     [
+      "Zoe",
+      "Cool! What do you do in the evening?"
+     ],
+     [
+      "Alex",
+      "We talk and play cards. It’s fun! And look, this is a photo of her cat."
+     ],
+     [
+      "Zoe",
+      "So cute!"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "write",
+   "type": "type",
+   "name": "Напиши фразу",
+   "title": "Напиши пропущенное слово",
+   "now": "впиши одно слово и нажми «Проверить».",
+   "tip": "Проверь буквы. Можно послушать фразу ещё раз.",
+   "hint": "Если слово трудное, пусть ученик сначала послушает фразу целиком.",
+   "items": [
+    {
+     "gap": "___ a selfie",
+     "ans": "take",
+     "word": "take-a-selfie"
+    },
+    {
+     "gap": "___ an email",
+     "ans": "send",
+     "word": "send-an-email"
+    },
+    {
+     "gap": "___ a song",
+     "ans": "download",
+     "word": "download-a-song"
+    },
+    {
+     "gap": "___ a friend",
+     "ans": "text",
+     "word": "text-a-friend"
+    },
+    {
+     "gap": "chat ___",
+     "ans": "online",
+     "word": "chat-online"
+    },
+    {
+     "gap": "___ on the phone",
+     "ans": "talk",
+     "word": "talk-on-the-phone"
+    },
+    {
+     "gap": "surf the ___",
+     "ans": "Internet",
+     "word": "surf-the-internet"
+    },
+    {
+     "gap": "take a ___",
+     "ans": "photo",
+     "word": "take-a-photo"
+    }
+   ]
+  },
+  {
+   "id": "speak",
+   "type": "speak",
+   "name": "Расскажи сам",
+   "title": "Tell me about your phone",
+   "now": "говори вслух по карточкам и отмечай, что уже рассказал.",
+   "tip": "",
+   "hint": "Следите за s: my mum often texts. Ошибки разберите в конце. 5 минут.",
+   "items": [
+    {
+     "q": "What do you always do on your phone?",
+     "start": "I always …"
+    },
+    {
+     "q": "What do you often do?",
+     "start": "I often …"
+    },
+    {
+     "q": "What do you sometimes do?",
+     "start": "I sometimes …"
+    },
+    {
+     "q": "What do you never do?",
+     "start": "I never …"
+    },
+    {
+     "q": "And your mum, dad or friend?",
+     "start": "My mum often …"
+    }
+   ],
+   "sub": "Расскажи, что ты делаешь в телефоне и как часто."
+  }
+ ]
+}
